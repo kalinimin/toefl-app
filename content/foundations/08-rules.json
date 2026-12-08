@@ -1,0 +1,74 @@
+{
+  "id": "foundation-08-rules",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 4 · Обязанность и разрешение",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "В объявлениях различайте требования, запреты и возможности. Найдите слова, которые меняют силу правила.",
+    "passage": "The language room is open to all students. You must show your student card at the desk. You can bring a bottle of water, but you must not eat in the room. Headphones are available at the desk, so you don’t have to bring your own. Please return borrowed headphones before you leave.",
+    "items": [
+      {
+        "prompt": "A student arrives without headphones. What can she do?",
+        "options": [
+          "Go home for her own pair.",
+          "Borrow a pair at the desk.",
+          "Enter only with a friend."
+        ],
+        "answer": "Borrow a pair at the desk.",
+        "explanation": "Don’t have to означает отсутствие обязанности. Выдачу наушников подтверждает available at the desk."
+      },
+      {
+        "prompt": "The room is available after two. This means you can ___ after two.",
+        "options": [
+          "use the room",
+          "buy the room",
+          "lock the room"
+        ],
+        "answer": "use the room",
+        "explanation": "Available здесь означает «доступен для использования». О людях это слово может означать «свободен»."
+      },
+      {
+        "prompt": "Eating here is forbidden. You ___ eat here.",
+        "options": [
+          "don’t have to",
+          "might",
+          "must not"
+        ],
+        "answer": "must not",
+        "explanation": "Must not выражает запрет. Don’t have to означает, что действие необязательно."
+      },
+      {
+        "prompt": "Скажите посетителям, что им необязательно платить.",
+        "pieces": [
+          "have to",
+          "Visitors",
+          "pay.",
+          "don’t"
+        ],
+        "answer": "Visitors don’t have to pay.",
+        "explanation": "Don’t have to + глагол сообщает об отсутствии обязанности."
+      },
+      {
+        "prompt": "Составьте два правила для учебной комнаты: что сделать обязательно и что делать необязательно.",
+        "model": "You must close the door after six. You don’t have to book a desk in advance.",
+        "checklist": [
+          "Из первого правила ясно, что обязательно?",
+          "Второе правило действительно оставляет выбор?"
+        ]
+      },
+      {
+        "prompt": "Your friend is new at your library. Объясните, что можно взять, что запрещено и почему. Затем ответьте на вопрос о том, что нужно принести. Говорите 30–35 секунд.",
+        "model": "You can borrow a tablet at the desk. You must not take it outside because other students need it here. You don’t have to bring headphones, but you must bring your student card.",
+        "checklist": [
+          "Использовали разные выражения для разрешения и запрета?",
+          "Повторите с правилами места, где вы бываете."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

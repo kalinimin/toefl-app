@@ -1,0 +1,74 @@
+{
+  "id": "foundation-11-study-partners",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 6 · Причина и результат",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Разделите проблему, изменение и результат. Перескажите их в другом порядке с because и so.",
+    "passage": "Students in a reading club used to discuss every new word. They rarely finished a whole story before the meeting ended. Then each pair chose just three useful expressions to discuss. The pairs had more time to finish the story, so they could also talk about its ending. Some students still looked up extra words at home.",
+    "items": [
+      {
+        "prompt": "Why could the pairs discuss the ending?",
+        "options": [
+          "They stopped reading stories at home.",
+          "They spent less meeting time on individual words.",
+          "The new stories were all shorter."
+        ],
+        "answer": "They spent less meeting time on individual words.",
+        "explanation": "Изменился способ работы со словами. О сокращении самих рассказов в тексте не говорится."
+      },
+      {
+        "prompt": "If an expression is new, you can look it up. What do you do?",
+        "options": [
+          "Find its meaning in a dictionary or other source.",
+          "Say it more loudly.",
+          "Write it at the top of a page."
+        ],
+        "answer": "Find its meaning in a dictionary or other source.",
+        "explanation": "Look up a word — найти сведения о слове. С местоимением: look it up."
+      },
+      {
+        "prompt": "We talked about fewer words, ___ we finished the story.",
+        "options": [
+          "because",
+          "although",
+          "so"
+        ],
+        "answer": "so",
+        "explanation": "Вторая часть называет результат. So направляет мысль от причины к следствию."
+      },
+      {
+        "prompt": "Дайте причину выбора более короткой статьи.",
+        "pieces": [
+          "because",
+          "I was tired.",
+          "a shorter article",
+          "I chose"
+        ],
+        "answer": "I chose a shorter article because I was tired.",
+        "explanation": "После because стоит причина выбора. При чтении ищите ответ на why."
+      },
+      {
+        "prompt": "Опишите одну ситуацию двумя способами. Сначала начните с результата и используйте because. Затем начните с причины и используйте so.",
+        "model": "I walked home because the bus was full. The bus was full, so I walked home.",
+        "checklist": [
+          "В обоих предложениях сохраняется одна причина?",
+          "После so идёт результат?"
+        ]
+      },
+      {
+        "prompt": "A friend stops at every unfamiliar word. Give them advice and explain why. Приведите пример, когда значение слова всё-таки стоит проверить. Говорите 35–40 секунд.",
+        "model": "Try reading the paragraph once before you open a dictionary. You may understand the main idea from the other words, so you can keep reading. If the same word appears in every sentence and you are still lost, look it up.",
+        "checklist": [
+          "Есть совет, причина и конкретный пример?",
+          "Замените одну связку, сохранив смысл."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

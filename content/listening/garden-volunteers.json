@@ -1,0 +1,38 @@
+{
+  "id": "starter-garden-volunteers",
+  "type": "announcement",
+  "section": "listening",
+  "cefr": "B1",
+  "topic": "Saturday in the garden",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": "A quick update for Saturday’s garden volunteers. We’ll still meet at nine by the greenhouse, even if it rains. The truck carrying our young trees has been delayed. Instead of planting, we’ll mark the places where the trees will go. We have gloves and measuring tapes for everyone. Please bring a bottle of water, since the outdoor fountain is closed for repairs. We’ll finish before lunch as planned.",
+    "items": [
+      {
+        "prompt": "What change is the speaker announcing?",
+        "options": [
+          "The group will meet after lunch.",
+          "Volunteers will mark planting sites.",
+          "The meeting will move indoors.",
+          "Participants must supply their own gloves."
+        ],
+        "answer": "Volunteers will mark planting sites.",
+        "explanation": "Поставка саженцев задерживается. Время и место встречи остаются прежними."
+      },
+      {
+        "prompt": "Why should volunteers bring water?",
+        "options": [
+          "The temperature is expected to rise.",
+          "Lunch will be served outdoors.",
+          "They must water the trees.",
+          "The drinking fountain is unavailable."
+        ],
+        "answer": "The drinking fountain is unavailable.",
+        "explanation": "Причину вводит since: питьевой фонтанчик ремонтируют. Деревьев для посадки пока нет."
+      }
+    ]
+  }
+}

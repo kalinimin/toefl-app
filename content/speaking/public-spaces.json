@@ -1,0 +1,49 @@
+{
+  "id": "starter-public-spaces",
+  "type": "interview",
+  "section": "speaking",
+  "cefr": "C1",
+  "topic": "Sharing public spaces",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Вы участвуете в исследовательском интервью. Слушайте вопросы по очереди и сразу отвечайте вслух по-английски. Ориентир — 45 секунд на каждый ответ. После ответа сравните его с примером и попробуйте ещё раз со своим примером.",
+    "passage": "An urban studies researcher is asking residents how shared spaces serve different groups.",
+    "items": [
+      {
+        "audio": "Describe a public space you use. What do you usually do there?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "There is a covered square beside our station where I often wait between trains. I usually buy tea and sit near the noticeboard. I like that I can see the arrivals screen without standing in the busiest part of the station. On rainy days the square also gives people somewhere dry to meet.",
+        "checklist": [
+          "Назовите место, действие и деталь, которая помогает слушателю представить обстановку."
+        ]
+      },
+      {
+        "audio": "Think of a time when people wanted to use that space in different ways. What happened?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "Last winter a choir rehearsed in the square while commuters were listening for platform changes. People at the back couldn’t hear the announcements. A station employee asked the singers to move to the far side of the square. That small change let the rehearsal continue and made the announcements much easier to hear.",
+        "checklist": [
+          "Назовите обе потребности. Завершите рассказ наблюдаемым результатом."
+        ]
+      },
+      {
+        "audio": "Would you give local residents or occasional visitors more influence over changes to a shared space?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "I would give residents a slightly larger role because they see the square at different times of day. Still, a visitor may notice a problem that residents have learned to ignore, such as a confusing exit sign. I would combine a residents’ meeting with short interviews at the station so that the final plan reflects both kinds of experience.",
+        "checklist": [
+          "Сформулируйте приоритет, обоснуйте его и покажите, где у второго мнения есть ценность."
+        ]
+      },
+      {
+        "audio": "If a city could count visitors but could not interview them, how well could it judge the success of a redesigned square?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "Counts would give the city a starting point, especially if it compared similar hours before and after the redesign. But a busy square isn’t necessarily a comfortable one. People might pass through because the station exit moved. I would also observe how long people stay and which benches they choose. Those observations could narrow the possible explanations, although they still wouldn’t tell us exactly how people feel.",
+        "checklist": [
+          "Различите то, что можно наблюдать, и то, что приходится предполагать.",
+          "Предложите дополнительное наблюдение, которое доступно без интервью."
+        ]
+      }
+    ]
+  }
+}

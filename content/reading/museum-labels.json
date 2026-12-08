@@ -1,0 +1,71 @@
+{
+  "id": "starter-museum-labels",
+  "type": "academic_passage",
+  "section": "reading",
+  "cefr": "C1",
+  "topic": "What a museum label changes",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "При чтении отделите наблюдение от объяснения. Найдите фразу, которая ограничивает вывод авторов.",
+    "passage": "A museum wanted visitors to spend more time examining objects. Its staff suspected that a label beginning with a question might direct attention toward features visitors otherwise overlooked. To test the idea, staff chose a clay bowl decorated with a row of uneven marks. On some days its label described how the bowl had been made. On other days the label began by asking visitors where the maker’s tool might have slipped. Both versions offered the same account of the marks below the opening line.\n\nAn observer recorded how long visitors stood near the bowl. People stayed longer on days when the question appeared. Several also pointed at specific marks while talking with a companion. Staff initially took these behaviors as evidence that the question encouraged closer examination.\n\nYet the two observations support different conclusions. A longer stop could simply mean that visitors needed more time to read the question. Pointing at the bowl more directly suggests attention to its surface, although it does not reveal what a visitor understood. The museum therefore planned a follow-up. After visitors had left the gallery, staff would ask them to pick the bowl’s pattern from several drawings. Such a task could show whether a detail noticed in the gallery remained in memory.",
+    "items": [
+      {
+        "prompt": "What is the main purpose of the final paragraph?",
+        "options": [
+          "To describe how the bowl was repaired",
+          "To evaluate the evidence and propose another measure",
+          "To argue that all labels should begin with questions",
+          "To explain why the museum removed the drawings"
+        ],
+        "answer": "To evaluate the evidence and propose another measure",
+        "explanation": "Автор сначала разбирает, что означают длительность остановки и жесты, затем предлагает проверить память."
+      },
+      {
+        "prompt": "What remained the same across the two labels?",
+        "options": [
+          "The opening sentence",
+          "The day on which each appeared",
+          "The visitors who read them",
+          "The account below the opening line"
+        ],
+        "answer": "The account below the opening line",
+        "explanation": "Авторы меняли начало этикетки. За ним следовало одно и то же объяснение следов."
+      },
+      {
+        "prompt": "Why might a longer stop be difficult to interpret?",
+        "options": [
+          "Reading the question itself may take extra time.",
+          "Observers measured only visitors who came alone.",
+          "The bowl was moved every day.",
+          "Visitors were asked to wait for a drawing."
+        ],
+        "answer": "Reading the question itself may take extra time.",
+        "explanation": "Время у экспоната включает и чтение. По одной длительности нельзя установить, сколько смотрели на чашу."
+      },
+      {
+        "prompt": "What does 'it' in 'although it does not reveal' refer to?",
+        "options": [
+          "The surface",
+          "The label",
+          "Pointing at the bowl",
+          "The maker’s tool"
+        ],
+        "answer": "Pointing at the bowl",
+        "explanation": "Оборот ограничивает вывод из жеста посетителя. Жест показывает направление внимания."
+      },
+      {
+        "prompt": "What would success on the proposed drawing task demonstrate most directly?",
+        "options": [
+          "That the visitor knew the maker’s identity",
+          "That the visitor retained a visual detail",
+          "That the question was faster to read",
+          "That the visitor preferred this gallery"
+        ],
+        "answer": "That the visitor retained a visual detail",
+        "explanation": "Рисунки показывают после выхода. Узнать узор можно, если его признаки сохранились в памяти."
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Storage } from './storage';
 import type { TaskFile } from './types';
+import { withStarterTasks } from './starter-tasks';
 
 const settingsPrefix = 'toefl:settings:';
 const taskPrefix = 'toefl:task:';
@@ -17,7 +18,7 @@ function readTasks(): TaskFile[] {
     .filter((task) => task !== null);
 }
 
-const storage: Storage = {
+const storage: Storage = withStarterTasks({
   async getKv(key) {
     return localStorage.getItem(settingsPrefix + key);
   },
@@ -35,7 +36,9 @@ const storage: Storage = {
     return readTasks()
       .filter((task) => task.section === section)
       .sort((a, b) => a.type.localeCompare(b.type) || a.cefr.localeCompare(b.cefr) || a.id.localeCompare(b.id))
-      .map(({ id, type, cefr, version }) => ({ id, type, section, cefr, version, attempts: 0, best: null }));
+      .map(({ id, type, cefr, version, topic, content }) => ({
+        id, type, section, cefr, version, topic, practice: Number(content.format === 'practice-v1'), attempts: 0, best: null,
+      }));
   },
   async getTask(id) {
     return readTask(taskPrefix + id);
@@ -49,7 +52,7 @@ const storage: Storage = {
   async removeTask(id) {
     localStorage.removeItem(taskPrefix + id);
   },
-};
+});
 
 export function StorageProvider({ children }: { children: ReactNode }) {
   return children;

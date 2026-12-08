@@ -1,0 +1,71 @@
+{
+  "id": "starter-studio-tour",
+  "type": "listen_repeat",
+  "section": "speaking",
+  "cefr": "B1",
+  "topic": "A tour of the pottery studio",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Вы проводите нового участника по зданию. Прослушайте каждую фразу один раз и сразу повторите её вслух как можно точнее. Ориентир на ответ — 8–12 секунд. Затем откройте текст, отметьте одно расхождение и повторите фразу ещё раз.",
+    "items": [
+      {
+        "audio": "Welcome to the studio.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Welcome to the studio.",
+        "checklist": [
+          "Слышны ли безударные to the между Welcome и studio?"
+        ]
+      },
+      {
+        "audio": "Leave your bag on this shelf.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Leave your bag on this shelf.",
+        "checklist": [
+          "Проверьте предлог on и указательное слово this."
+        ]
+      },
+      {
+        "audio": "The blue aprons hang beside the sink.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "The blue aprons hang beside the sink.",
+        "checklist": [
+          "Сохраните множественное число в aprons и место beside the sink."
+        ]
+      },
+      {
+        "audio": "Pick up a tray before you choose your clay.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Pick up a tray before you choose your clay.",
+        "checklist": [
+          "Проверьте порядок двух действий. Tray и clay должны различаться на слух."
+        ]
+      },
+      {
+        "audio": "When the wheel stops, lift your hands slowly.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "When the wheel stops, lift your hands slowly.",
+        "checklist": [
+          "Сделайте короткую паузу после stops и сохраните наречие slowly."
+        ]
+      },
+      {
+        "audio": "If your bowl is still damp, place it on the lower rack.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "If your bowl is still damp, place it on the lower rack.",
+        "checklist": [
+          "Сохраните условие со still и уточнение lower в конце инструкции."
+        ]
+      },
+      {
+        "audio": "Before you leave the studio, check that every tool you borrowed is back in its drawer.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Before you leave the studio, check that every tool you borrowed is back in its drawer.",
+        "checklist": [
+          "Разделите на блоки Before you leave the studio / check that every tool you borrowed / is back in its drawer. Проверьте every и its."
+        ]
+      }
+    ]
+  }
+}

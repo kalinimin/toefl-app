@@ -47,20 +47,9 @@ export default function Home() {
   }
 
   const total = Object.values(counts).reduce((a, b) => a + b, 0);
-  const needsSetup = settings && (!settings.contentUrl || !settings.hasAzureKey);
 
   return (
     <Screen>
-      {needsSetup && (
-        <Card href="/settings">
-          <T v="heading">Нужна настройка</T>
-          <T v="muted">
-            {!settings.contentUrl ? 'Укажите адрес репозитория с заданиями. ' : ''}
-            {!settings.hasAzureKey ? 'Ключ Azure понадобится для Speaking.' : ''}
-          </T>
-        </Card>
-      )}
-
       <View style={{ gap: 12, flexDirection: wide ? 'row' : 'column', flexWrap: wide ? 'wrap' : 'nowrap' }}>
         {SECTIONS.map((s) => (
           <Card
@@ -82,7 +71,7 @@ export default function Home() {
         <T v="small">
           {lastSync
             ? `Последнее обновление: ${new Date(lastSync).toLocaleString('ru-RU')} · всего ${total}`
-            : 'Задания ещё не загружались'}
+            : 'Встроенные задания готовы. Для загрузки дополнительных заданий укажите адрес каталога в настройках.'}
         </T>
         {error && <T v="danger">{error}</T>}
         {report && (

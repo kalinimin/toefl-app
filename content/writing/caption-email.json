@@ -1,0 +1,25 @@
+{
+  "id": "starter-caption-email",
+  "type": "write_email",
+  "section": "writing",
+  "cefr": "B2",
+  "topic": "Correcting an exhibition caption",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Отведите 7 минут на чтение и письмо. Напишите адресату по-английски, выполнив все три пункта. После ответа сравните письмо с образцом и отредактируйте одну фразу.",
+    "passage": "You lent a photograph to the university gallery. A preview shows it labeled “North Market, 1980,” although the photograph was taken in 1990. The exhibition opens on Monday. Write to the gallery coordinator, Dr. Ellis.\n\n• Identify the photograph and the error.\n• Explain why the date matters to visitors.\n• Suggest a correction and offer evidence.",
+    "items": [
+      {
+        "prompt": "Write your email to Dr. Ellis.",
+        "model": "Dear Dr. Ellis,\n\nThank you for sending the exhibition preview. I noticed that the caption for my photograph of North Market gives the year as 1980. My father took the picture in 1990, just after the old market hall reopened. With the earlier date, visitors may think they are looking at the building before the renovation.\n\nCould you change the year on the caption before Monday’s opening? I can send you a scan of the dated note on the back of the print this afternoon if that would help.\n\nBest regards,\nAlex Chen",
+        "checklist": [
+          "Указаны снимок и обе даты, поэтому адресат может быстро найти ошибку.",
+          "Объясните, как неверная дата меняет понимание снимка посетителем.",
+          "Уточните желаемое исправление и предложите проверяемое подтверждение. Проверьте вежливость тона."
+        ]
+      }
+    ]
+  }
+}

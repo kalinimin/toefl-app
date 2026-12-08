@@ -1,0 +1,52 @@
+{
+  "id": "starter-learning-a-skill",
+  "type": "interview",
+  "section": "speaking",
+  "cefr": "B1",
+  "topic": "Learning a practical skill",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Вы участвуете в исследовательском интервью. Слушайте вопросы по очереди и сразу отвечайте вслух по-английски. Ориентир — 45 секунд на каждый ответ. После ответа сравните его с примером и попробуйте ещё раз со своим примером.",
+    "passage": "A researcher is interviewing students about how they learn practical skills.",
+    "items": [
+      {
+        "audio": "Tell me about a practical skill you learned recently. Where did you learn it?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "Last month I learned how to patch a bicycle tire at a workshop near my apartment. I ride to class most days, so I wanted to stop depending on my roommate whenever I got a flat. I took my own bike to the workshop and practiced on its front wheel. That made the lesson easy to remember because the equipment was already familiar.",
+        "checklist": [
+          "Назовите навык и место. Добавьте одну деталь из своего опыта.",
+          "Проверьте прошедшее время в рассказе о первом занятии."
+        ]
+      },
+      {
+        "audio": "What part was difficult at first, and what helped you improve?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "Finding the tiny hole was harder than putting on the patch. At first I kept turning the tire around and losing the spot. The instructor showed me how to put a small chalk mark beside it. On my second try I found the mark immediately, and the repair went much faster.",
+        "checklist": [
+          "Назовите одну трудность, конкретное действие и его результат.",
+          "Проверьте, понятно ли, чем вторая попытка отличалась от первой."
+        ]
+      },
+      {
+        "audio": "Would you rather learn your next skill alone or with another person? Why?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "I’d choose another person for the first lesson. A video can show the right movement, but it can’t see what my hands are doing. When I fixed my tire, the instructor noticed that I was pressing too lightly. Once I knew what the pressure should feel like, I was happy to practice on my own.",
+        "checklist": [
+          "Озвучьте предпочтение и свяжите причину с примером.",
+          "Добавьте подробность о том, как выбранный способ помогает именно вам."
+        ]
+      },
+      {
+        "audio": "Should universities give students time to learn skills outside their degree programs? Why or why not?",
+        "prompt": "Answer the interviewer aloud.",
+        "model": "Yes. A short practical class can make students more independent without taking much time away from their main course. For example, someone who can repair a bicycle might miss fewer morning lectures. I would offer optional sessions at lunchtime so that a chemistry student and a music student could both attend without changing their schedules.",
+        "checklist": [
+          "Ответьте на вопрос о вузах, расширив личный пример до более общего аргумента.",
+          "Проверьте, есть ли в конце законченная мысль о том, как это могло бы работать."
+        ]
+      }
+    ]
+  }
+}

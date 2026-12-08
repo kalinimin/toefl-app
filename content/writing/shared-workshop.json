@@ -1,0 +1,25 @@
+{
+  "id": "starter-shared-workshop",
+  "type": "academic_discussion",
+  "section": "writing",
+  "cefr": "B2",
+  "topic": "Who should get workshop time?",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Отведите 10 минут на чтение и ответ. Напишите по-английски не менее 100 слов: сформулируйте позицию, откликнитесь на реплику участника и добавьте собственный аргумент с примером.",
+    "passage": "Professor Ruiz: Our university workshop has more applicants than places. Should it give equal access by lottery or give priority to students who need equipment for a course? Explain which policy you support.\n\nLeila: A lottery gives beginners a chance. Students who are only curious may discover a new skill.\n\nOwen: A student with a course deadline cannot simply try again next month. Required projects should come first.",
+    "items": [
+      {
+        "prompt": "Contribute to the discussion about workshop access.",
+        "model": "I would give course projects priority for part of the week and use a lottery for the remaining sessions. Owen makes a fair point about deadlines. A student who needs a cutting machine to finish an assignment could lose a grade because of an unlucky draw. However, Leila’s argument matters because a workshop also has a teaching role outside formal courses. For example, a history student might want to make a model for a display without being enrolled in a design class. Reserving two evenings for an open lottery would give that student a realistic opportunity. The workshop could review attendance after a month and adjust the balance if either group leaves places empty.",
+        "checklist": [
+          "Сформулируйте правило распределения мест так, чтобы читатель мог применить его на практике.",
+          "Свяжите своё предложение хотя бы с одной репликой. В образце идея двух расписаний учитывает оба мнения.",
+          "Найдите пример, который добавляет новый аргумент. Проверьте, пояснили ли вы связь примера с выводом."
+        ]
+      }
+    ]
+  }
+}

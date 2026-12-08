@@ -1,0 +1,51 @@
+{
+  "id": "starter-at-the-help-desk",
+  "type": "choose_response",
+  "section": "listening",
+  "cefr": "B1",
+  "topic": "At the help desk",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прослушайте реплику и выберите естественный ответ. Сначала определите, что делает собеседник: предлагает помощь, просит об услуге или уточняет информацию.",
+    "items": [
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "Yes, it’s heavier than the other one.",
+          "Sure. I can hold it while you lift the box.",
+          "The door was painted last week.",
+          "No, I didn’t order a box."
+        ],
+        "answer": "Sure. I can hold it while you lift the box.",
+        "explanation": "У человека заняты руки. Could you… здесь выражает просьбу придержать дверь.",
+        "audio": "Could you get the door? My hands are full."
+      },
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "The printer is on the second floor.",
+          "I printed three copies yesterday.",
+          "It opens at nine, just after breakfast.",
+          "Yes, the desk is made of wood."
+        ],
+        "answer": "It opens at nine, just after breakfast.",
+        "explanation": "Собеседнику нужно время начала работы стойки. Место расположения принтера не отвечает на вопрос.",
+        "audio": "Do you know when the printing desk opens?"
+      },
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "Thanks, but I’ve already found the page.",
+          "Yes, you handed it in yesterday.",
+          "The book is due next Friday.",
+          "It’s on the third shelf from the left."
+        ],
+        "answer": "Thanks, but I’ve already found the page.",
+        "explanation": "Would you like a hand? — предложение помочь. Ответ вежливо объясняет, почему помощь уже не нужна.",
+        "audio": "Would you like a hand finding the timetable?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "foundation-06-quiet-route",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 3 · Как сравнить варианты",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сравните маршруты по двум разным признакам. Используйте противопоставление, когда один вариант выигрывает только по одному признаку.",
+    "passage": "Two paths lead from my flat to college. The main road takes fifteen minutes, but the traffic is loud. The park path takes twenty minutes. It has benches and no cars. I take the main road before an early class. On the way home I often choose the park because I can talk with a friend there.",
+    "items": [
+      {
+        "prompt": "Which route would the writer probably take when class starts soon?",
+        "options": [
+          "The main road, since it takes less time.",
+          "The park path, since it has benches.",
+          "Either route, since they take the same time."
+        ],
+        "answer": "The main road, since it takes less time.",
+        "explanation": "Главная дорога занимает 15 минут, парк — 20. Автор связывает раннее занятие с быстрым маршрутом."
+      },
+      {
+        "prompt": "You leave your flat and walk to class. You are ___.",
+        "options": [
+          "on your way home",
+          "at the end of class",
+          "on your way to college"
+        ],
+        "answer": "on your way to college",
+        "explanation": "On your way to + место означает «по дороге в …». Со словом home предлог to опускают."
+      },
+      {
+        "prompt": "The park path is ___ than the main road.",
+        "options": [
+          "as quiet",
+          "quieter",
+          "quietest"
+        ],
+        "answer": "quieter",
+        "explanation": "Для сравнения двух маршрутов используйте quieter than. Для равенства понадобилось бы as quiet as."
+      },
+      {
+        "prompt": "Сравните две поездки по времени.",
+        "pieces": [
+          "the bus.",
+          "The train",
+          "than",
+          "is faster"
+        ],
+        "answer": "The train is faster than the bus.",
+        "explanation": "Порядок в сравнении: что сравниваем + is faster than + с чем сравниваем."
+      },
+      {
+        "prompt": "Сравните два места для занятий. Напишите, какое тише и какое удобнее лично для вас.",
+        "model": "The library is quieter than my kitchen. My kitchen is more convenient because I can study there after dinner.",
+        "checklist": [
+          "Есть сравнение с than?",
+          "Вы уточнили, почему второе качество важно именно вам?"
+        ]
+      },
+      {
+        "prompt": "Which is better for you, walking or taking a bus? Дайте выбор, сравнение и пример из своей недели. Говорите 30 секунд.",
+        "model": "Walking is better for me on most days. It is slower than the bus, but I can listen to music on my way to class. On Friday I take the bus because my first lesson starts early.",
+        "checklist": [
+          "В ответе есть признак сравнения и конкретный день или случай?",
+          "Повторите без слова better, назвав точное преимущество."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

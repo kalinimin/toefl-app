@@ -1,0 +1,38 @@
+{
+  "id": "starter-reserve-shelf",
+  "type": "announcement",
+  "section": "listening",
+  "cefr": "B2",
+  "topic": "The reserve shelf after six",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": "For students borrowing course books from the reserve shelf, we’re trying a new evening policy. Until six, the usual two-hour loan applies. After six, a book may leave the building overnight, provided no one is waiting for that title. It must be back at the desk before nine the next morning. Please speak to a librarian when checking it out. The self-service machines will still print the old two-hour deadline during this trial.",
+    "items": [
+      {
+        "prompt": "Who can take a reserve book home overnight?",
+        "options": [
+          "Anyone who uses a self-service machine",
+          "Anyone who checks it out before six",
+          "A borrower after six if nobody is waiting for that book",
+          "Only a student who has already kept it for two hours"
+        ],
+        "answer": "A borrower after six if nobody is waiting for that book",
+        "explanation": "В объявлении два условия: выдача после шести и отсутствие очереди на эту книгу."
+      },
+      {
+        "prompt": "Why does the speaker mention the machines?",
+        "options": [
+          "To explain why borrowers should check out with staff",
+          "To announce that the machines will close at six",
+          "To advise students to return books through them",
+          "To show how to join the waiting list"
+        ],
+        "answer": "To explain why borrowers should check out with staff",
+        "explanation": "Автомат печатает старый срок. Во время пробного периода выдачу оформляет библиотекарь."
+      }
+    ]
+  }
+}

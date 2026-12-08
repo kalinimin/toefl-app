@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { Platform, StyleSheet, TextInput, View } from 'react-native';
+import { ProgressSettings } from '../components/progress-settings';
 import { Button, Card, Screen, T, useColors } from '../components/ui';
 import {
   loadSettings,
@@ -58,6 +59,7 @@ export default function SettingsScreen() {
 
   return (
     <Screen>
+      {Platform.OS === 'web' && <ProgressSettings />}
       <Card>
         <T v="heading">Репозиторий заданий</T>
         <T v="small">Ссылка на публичный репозиторий GitHub или raw-адрес папки с index.json.</T>
@@ -72,7 +74,7 @@ export default function SettingsScreen() {
           autoCorrect={false}
           keyboardType="url"
         />
-        {preview && preview !== contentUrl.trim() && <T v="small">Будет использовано: {preview}</T>}
+        {preview.length > 0 && preview !== contentUrl.trim() && <T v="small">Будет использовано: {preview}</T>}
       </Card>
 
       <Card>

@@ -1,0 +1,71 @@
+{
+  "id": "starter-counting-bikes",
+  "type": "academic_passage",
+  "section": "reading",
+  "cefr": "B2",
+  "topic": "The missing cyclists",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте описание исследования. Отмечайте, кого учитывает каждый способ подсчёта и какой вывод позволяют сделать данные.",
+    "passage": "When a town opened a riverside cycling path, planners wanted to know whether more residents had begun cycling to work. They put a counter at the entrance to the path. By the end of September, it was recording twice as many trips each morning as it had in June. At first glance, the result looked encouraging.\n\nA counter, however, measures movement past a point. A rider who previously took a parallel street would now appear in the path data even if she had cycled to work for years. In addition, a person taking a morning ride for pleasure would be counted alongside someone traveling to an office. The device could distinguish neither the rider’s previous route nor the purpose of the trip.\n\nTo investigate further, the planners asked a randomly selected group of residents how they usually got to work, both before the path opened and again in September. The share who reported cycling changed little. Meanwhile, counts on the parallel street fell. Taken together, the findings suggest that the path attracted many existing cyclists. For a town concerned about traffic safety, this could still be a valuable outcome. It simply answers a different question from the one about changing commuting habits.",
+    "items": [
+      {
+        "prompt": "What distinction is central to the passage?",
+        "options": [
+          "Morning travel and evening travel",
+          "The cost of surveys and the cost of counters",
+          "Use of one path and growth in bicycle commuting",
+          "Office workers and town planners"
+        ],
+        "answer": "Use of one path and growth in bicycle commuting",
+        "explanation": "Счётчик показал рост поездок по дорожке. Исходный вопрос касался доли жителей, добирающихся на работу на велосипеде."
+      },
+      {
+        "prompt": "Why does the author mention a morning ride for pleasure?",
+        "options": [
+          "To illustrate a trip that the device could misclassify as commuting",
+          "To explain why the counter operated only on weekends",
+          "To identify the largest group of cyclists",
+          "To argue that residents need more leisure time"
+        ],
+        "answer": "To illustrate a trip that the device could misclassify as commuting",
+        "explanation": "Счётчик фиксирует пересечение точки. Цель поездки он определить не может."
+      },
+      {
+        "prompt": "In paragraph 2, 'distinguish' is closest in meaning to which expression?",
+        "options": [
+          "Keep safe",
+          "Make more common",
+          "Travel along",
+          "Tell apart or identify"
+        ],
+        "answer": "Tell apart or identify",
+        "explanation": "Два примера показывают, какие различия в поездках прибор не распознаёт."
+      },
+      {
+        "prompt": "Which result supports the idea that riders switched routes?",
+        "options": [
+          "Office hours began earlier.",
+          "Trips on the parallel street declined.",
+          "September had more working days.",
+          "Planners interviewed only new cyclists."
+        ],
+        "answer": "Trips on the parallel street declined.",
+        "explanation": "Если часть велосипедистов перешла на дорожку, снижение потока на прежней улице ожидаемо."
+      },
+      {
+        "prompt": "Which claim would require additional evidence?",
+        "options": [
+          "The counter recorded more trips in September than in June.",
+          "The survey asked residents about travel to work.",
+          "The new path reduced the number of cycling injuries.",
+          "Some trips past the counter could be recreational."
+        ],
+        "answer": "The new path reduced the number of cycling injuries.",
+        "explanation": "Безопасность названа возможной пользой. Сведения о травмах в исследовании не приводятся."
+      }
+    ]
+  }
+}

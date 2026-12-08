@@ -1,0 +1,49 @@
+{
+  "id": "starter-archive-booking",
+  "type": "daily_life",
+  "section": "reading",
+  "cefr": "B2",
+  "topic": "A booking at the city archive",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте переписку и определите, какие условия бронирования действуют после ответа сотрудника.",
+    "passage": "From: Nia Patel\nCould our history group view the original market maps on Friday? Five of us can come at 11. We would also like to photograph two pages for our exhibition.\n\nFrom: Archive desk\nThe reading room seats four visitors per appointment. I have held the 11 o’clock slot until Wednesday afternoon. If someone can come later, the fifth member can use the same materials at 12. Please reply with names for each slot. You may take reference photos without flash. Displaying any image in an exhibition requires separate written permission from the collection owner.",
+    "items": [
+      {
+        "prompt": "Why does the archive suggest a noon visit?",
+        "options": [
+          "The maps arrive at noon.",
+          "Photos are allowed only after 11.",
+          "The owner will be present at noon.",
+          "The room cannot seat the whole group at once."
+        ],
+        "answer": "The room cannot seat the whole group at once.",
+        "explanation": "В читальном зале четыре места, а в группе пять человек. Для пятого предлагают отдельное время."
+      },
+      {
+        "prompt": "What must Nia do to keep the 11 o’clock slot?",
+        "options": [
+          "Send the visitors’ names before the hold expires",
+          "Pay for four seats by Friday",
+          "Obtain exhibition permission first",
+          "Ask the owner to bring the maps"
+        ],
+        "answer": "Send the visitors’ names before the hold expires",
+        "explanation": "Сотрудник временно держит бронь и просит назвать посетителей каждого сеанса."
+      },
+      {
+        "prompt": "Which activity needs additional permission?",
+        "options": [
+          "Viewing the originals at noon",
+          "Using a reference photo in the exhibition",
+          "Making handwritten notes",
+          "Taking a reference photo without flash"
+        ],
+        "answer": "Using a reference photo in the exhibition",
+        "explanation": "Правило различает личную справочную фотографию и публичный показ изображения."
+      }
+    ]
+  }
+}

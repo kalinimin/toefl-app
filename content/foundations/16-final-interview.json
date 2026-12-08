@@ -1,0 +1,74 @@
+{
+  "id": "foundation-16-final-interview",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 8 · Итоговая беседа без опор",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Контроль недели. Прочитайте новый текст один раз и сформулируйте его смысл одним предложением. Сравните свой устный ответ с тем, который давали на первой неделе.",
+    "passage": "Last term students could ask for help with essays only on Friday afternoons. Many students had classes at that time. This term the writing centre has added two short sessions before lunch on Tuesday. A student can reserve one place a week. If a session is full, the centre offers to send written comments instead. The new hours suit Dana, but she still prefers a meeting because she can ask a second question right away.",
+    "items": [
+      {
+        "prompt": "Which statement explains Dana’s preference?",
+        "options": [
+          "She can book two sessions every week.",
+          "Written comments are available only on Fridays.",
+          "A meeting lets her ask a follow-up question immediately."
+        ],
+        "answer": "A meeting lets her ask a follow-up question immediately.",
+        "explanation": "Последнее because даёт причину. Два занятия в расписании не означают две брони на одного человека."
+      },
+      {
+        "prompt": "What is a follow-up question?",
+        "options": [
+          "A question you must send before you meet",
+          "A question that develops an earlier answer",
+          "A question that cancels a booking"
+        ],
+        "answer": "A question that develops an earlier answer",
+        "explanation": "A follow-up question продолжает разговор и помогает уточнить услышанное."
+      },
+      {
+        "prompt": "Which question could Dana ask the centre politely?",
+        "options": [
+          "Could you tell me when the Tuesday session starts?",
+          "Could you tell me when does the Tuesday session start?",
+          "Could you tell me when starts the Tuesday session?"
+        ],
+        "answer": "Could you tell me when the Tuesday session starts?",
+        "explanation": "Сверьтесь с первой неделей: внутри вежливого вопроса стоит прямой порядок the session starts."
+      },
+      {
+        "prompt": "Предложите запасной вариант с if.",
+        "pieces": [
+          "I will ask",
+          "is full,",
+          "If the session",
+          "for written comments."
+        ],
+        "answer": "If the session is full, I will ask for written comments.",
+        "explanation": "В условии стоит Present Simple, в основной части — will + глагол."
+      },
+      {
+        "prompt": "Напишите координатору три предложения: попросите место, задайте вежливый вопрос и предложите вариант на случай полной группы.",
+        "model": "I’d like to reserve a place on Tuesday. Could you tell me what time the session ends? If the group is full, I will send my essay by email instead.",
+        "checklist": [
+          "Есть конкретная просьба, вежливый вопрос и запасной вариант?",
+          "Проверьте порядок слов внутри вопроса и форму глагола после if."
+        ]
+      },
+      {
+        "prompt": "Would you rather get help in a meeting or in writing? Ответьте без текста за 45 секунд. Затем представьте уточнение “When would the other option work better?” и ответьте ещё двумя фразами.",
+        "model": "I prefer a meeting because I can ask another question straight away. Last month a tutor showed me how to improve the first sentence of my essay. I tried again during our meeting and she checked it. Written advice would work better if I had a class at the same time. I could read the comments later.",
+        "checklist": [
+          "За 45 секунд прозвучали позиция, причина и пример?",
+          "Удалось ответить на уточнение двумя собственными фразами? Сравните с рассказом о своём дне в первом занятии."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

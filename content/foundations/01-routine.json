@@ -1,0 +1,74 @@
+{
+  "id": "foundation-01-routine",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 1 · Мой обычный день",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Стартовая проверка. Сначала прочитайте заметку без словаря. После каждого ответа назовите слова, которые помогли выбрать. В конце расскажите о своём дне.",
+    "passage": "I study at home on most evenings. On Thursdays I go to the library with my friend Jo. We choose a short article and read it twice. The first time, I try to understand the main idea. Then Jo asks me a question about one detail. I remember more when I explain the answer to someone.",
+    "items": [
+      {
+        "prompt": "Why does the writer answer Jo’s question?",
+        "options": [
+          "Jo needs help finding the library.",
+          "The writer has a test every Thursday.",
+          "Explaining helps the writer remember."
+        ],
+        "answer": "Explaining helps the writer remember.",
+        "explanation": "Последняя фраза объясняет пользу ответа. On Thursdays говорит, когда они встречаются."
+      },
+      {
+        "prompt": "You understand what an article is mostly about. You understand its ___.",
+        "options": [
+          "last word",
+          "main idea",
+          "first line"
+        ],
+        "answer": "main idea",
+        "explanation": "Main idea — главная мысль. Она может быть выражена несколькими предложениями."
+      },
+      {
+        "prompt": "Which sentence describes Jo’s weekly routine?",
+        "options": [
+          "Jo reads with a friend on Thursdays.",
+          "Jo read with a friend next Thursday.",
+          "Jo reading with a friend on Thursdays."
+        ],
+        "answer": "Jo reads with a friend on Thursdays.",
+        "explanation": "Для регулярного действия нужен Present Simple. После Jo (= she) добавляем -s к read."
+      },
+      {
+        "prompt": "Скажите, что вы обычно читаете после ужина.",
+        "pieces": [
+          "after dinner.",
+          "usually",
+          "I",
+          "read"
+        ],
+        "answer": "I usually read after dinner.",
+        "explanation": "Usually обычно ставят между подлежащим и смысловым глаголом."
+      },
+      {
+        "prompt": "Напишите два предложения о своих занятиях. В одном используйте usually, в другом объясните причину с because.",
+        "model": "I usually read on the bus. I choose short articles because my trip takes ten minutes.",
+        "checklist": [
+          "Есть подлежащее и глагол в каждом предложении?",
+          "После because названа причина вашего выбора?"
+        ]
+      },
+      {
+        "prompt": "Вслух, 20–30 секунд. When and where do you study? Добавьте одну деталь и причину. Затем повторите ответ, изменив день.",
+        "model": "I usually study at my kitchen table after dinner. On Saturday I read at the library because it is quiet there. I like short stories about travel.",
+        "checklist": [
+          "Удалось назвать место, время и причину?",
+          "Если слова не пришли сразу, повторите с опорами I usually… и because… ."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "foundation-12-evening-classes",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 6 · Хотя и однако",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте оба мнения. Отметьте, с чем автор согласен и что побуждает его выбрать другой вариант.",
+    "passage": "A college is choosing a time for a free evening class. Most students prefer six because they can come straight after their last lesson. Students with part-time jobs prefer eight. Although the later time suits fewer people, Maya supports it. She explains that students who finish work at seven have no other class they can attend.",
+    "items": [
+      {
+        "prompt": "Why does Maya support eight o’clock?",
+        "options": [
+          "It gives working students a chance they otherwise lack.",
+          "Most students have jobs until seven.",
+          "The six o’clock class costs more."
+        ],
+        "answer": "It gives working students a chance they otherwise lack.",
+        "explanation": "После although сначала названа уступка — желающих меньше. Последняя фраза даёт главный довод Майи."
+      },
+      {
+        "prompt": "A time suits me if it ___.",
+        "options": [
+          "starts sooner than expected",
+          "lasts longer than planned",
+          "fits my needs or schedule"
+        ],
+        "answer": "fits my needs or schedule",
+        "explanation": "Suit someone — подходить кому-то. Здесь речь об удобном времени."
+      },
+      {
+        "prompt": "___ six is popular, I prefer eight.",
+        "options": [
+          "However",
+          "Although",
+          "Because of"
+        ],
+        "answer": "Although",
+        "explanation": "Although присоединяет целую часть six is popular. However обычно связывает отдельные высказывания."
+      },
+      {
+        "prompt": "Признайте, что место удобно, и назовите недостаток.",
+        "pieces": [
+          "the room",
+          "is small.",
+          "the location is good,",
+          "Although"
+        ],
+        "answer": "Although the location is good, the room is small.",
+        "explanation": "После придаточной части с Although следует основная мысль."
+      },
+      {
+        "prompt": "Друг любит учиться в кафе, а вы предпочитаете другое место. Признайте один плюс кафе и объясните свой выбор.",
+        "model": "Although the café is close to home, I prefer the library. It is quieter, so I can concentrate there.",
+        "checklist": [
+          "В части с although назван реальный плюс кафе?",
+          "Вы объяснили собственное предпочтение?"
+        ]
+      },
+      {
+        "prompt": "Would you choose an early or a late English class? Ответьте человеку с другим расписанием. Признайте его довод, затем объясните свой и приведите пример. Ориентир — 40 секунд.",
+        "model": "I understand why some students want an early class. They have the rest of the day free. However, a late class suits me better because I work in the morning. Last term I missed two early lessons, so I would choose a time I can attend every week.",
+        "checklist": [
+          "Передали обе позиции и ясно выбрали одну?",
+          "Довод подкреплён конкретной деталью?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

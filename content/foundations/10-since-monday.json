@@ -1,0 +1,74 @@
+{
+  "id": "foundation-10-since-monday",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 5 · Как долго это продолжается",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Найдите начало периода и посчитайте длительность. Потренируйте since и for в вопросах и ответах.",
+    "passage": "Leo joined a reading group in September and still goes every week. At first the members read short notices. For the last three weeks they have read interviews instead. Leo finds the interviews harder, but he enjoys hearing why real people make different choices. Next month the group plans to try stories.",
+    "items": [
+      {
+        "prompt": "What is the group reading now?",
+        "options": [
+          "Short notices",
+          "Stories",
+          "Interviews"
+        ],
+        "answer": "Interviews",
+        "explanation": "At first отсылает к началу, for the last three weeks — к нынешнему периоду, next month — к планам."
+      },
+      {
+        "prompt": "I take part in a reading group. I ___ the group’s activities.",
+        "options": [
+          "write about",
+          "participate in",
+          "wait for"
+        ],
+        "answer": "participate in",
+        "explanation": "Take part in и participate in означают «участвовать в». Предлог in сохраняется в обоих сочетаниях."
+      },
+      {
+        "prompt": "Leo has been a member ___ September.",
+        "options": [
+          "since",
+          "for",
+          "during"
+        ],
+        "answer": "since",
+        "explanation": "Since вводит точку начала. For вводит длительность, например for three months."
+      },
+      {
+        "prompt": "Спросите, как долго собеседник живёт здесь.",
+        "pieces": [
+          "lived",
+          "How long",
+          "here?",
+          "have you"
+        ],
+        "answer": "How long have you lived here?",
+        "explanation": "Для ситуации, которая началась в прошлом и продолжается, подходит have lived."
+      },
+      {
+        "prompt": "Опишите привычку, которая сохраняется до сих пор. Одну фразу составьте с since, другую — с for.",
+        "model": "I have studied Spanish since September. For the last two weeks I have practiced with a friend.",
+        "checklist": [
+          "После since указана точка отсчёта?",
+          "После for стоит длина периода?"
+        ]
+      },
+      {
+        "prompt": "Tell a new classmate about an activity you still do. Скажите, когда вы начали, как долго занимаетесь и что изменилось. Ответьте на уточнение “Why do you still enjoy it?” — около 35 секунд.",
+        "model": "I have played chess since I was twelve. For the last year I have played at the library on Saturdays. I used to lose every game, but now I sometimes win. I still enjoy it because every game is different.",
+        "checklist": [
+          "Сказали, что занятие продолжается сейчас?",
+          "Назвали хотя бы одно изменение и причину продолжать?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

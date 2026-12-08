@@ -1,0 +1,66 @@
+{
+  "id": "starter-sound-maps",
+  "type": "complete_the_words",
+  "section": "reading",
+  "cefr": "B2",
+  "topic": "Mapping a soundscape",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Введите только пропущенные буквы. Каждая черта соответствует одной букве. Используйте смысл всего абзаца и форму соседних слов.",
+    "passage": "A map of a neighborhood can show what people hear as well as what they see. Small micro______ record sh___ samples bes___ busy str____ during sev____ visits un___ similar condi_____. These recor_____ allow car____ comparisons bet____ sites. A square that seems quiet at noon may sound quite different when its shops open in the morning. To avoid mistaking a temporary event for a permanent feature, the team returns on different days and notes unusual sounds in a field diary.",
+    "items": [
+      {
+        "prompt": "1. micro______",
+        "answer": "phones",
+        "explanation": "microphones. Запись ведут несколько микрофонов. Обратите внимание на множественное число."
+      },
+      {
+        "prompt": "2. sh___",
+        "answer": "ort",
+        "explanation": "short. Short уточняет продолжительность отдельных записей."
+      },
+      {
+        "prompt": "3. bes___",
+        "answer": "ide",
+        "explanation": "beside. Beside busy streets указывает на место рядом с улицами."
+      },
+      {
+        "prompt": "4. str____",
+        "answer": "eets",
+        "explanation": "streets. Busy streets обозначает несколько улиц, на которых берут пробы."
+      },
+      {
+        "prompt": "5. sev____",
+        "answer": "eral",
+        "explanation": "several. Several перед visits показывает, что специалисты возвращаются несколько раз."
+      },
+      {
+        "prompt": "6. un___",
+        "answer": "der",
+        "explanation": "under. Устойчивое сочетание under similar conditions описывает условия наблюдения."
+      },
+      {
+        "prompt": "7. condi_____",
+        "answer": "tions",
+        "explanation": "conditions. После similar стоит существительное во множественном числе. Точка уже напечатана."
+      },
+      {
+        "prompt": "8. recor_____",
+        "answer": "dings",
+        "explanation": "recordings. These recordings отсылает к звуковым образцам из предыдущего предложения."
+      },
+      {
+        "prompt": "9. car____",
+        "answer": "eful",
+        "explanation": "careful. Перед comparisons нужно прилагательное careful. В суффиксе -ful одна l."
+      },
+      {
+        "prompt": "10. bet____",
+        "answer": "ween",
+        "explanation": "between. Between sites связывает сравнение с разными местами записи."
+      }
+    ]
+  }
+}

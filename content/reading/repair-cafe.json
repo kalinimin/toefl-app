@@ -1,0 +1,38 @@
+{
+  "id": "starter-repair-cafe",
+  "type": "daily_life",
+  "section": "reading",
+  "cefr": "B1",
+  "topic": "A change at the repair café",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте объявление. Проследите, для кого изменились правила и что нужно сделать до визита.",
+    "passage": "Saturday Repair Café • Notice to visitors\n\nBecause the lift in Oak Hall is being serviced, this Saturday’s repair café will meet in the ground-floor art studio across the courtyard. Bring one small household item and any spare parts you already have. We can help with lamps and radios, but we have no tools for phones. If you reserved a place last week, your booking moves with us. Everyone else should email the studio by Friday at noon. Repairs are free. Donations go toward tools.",
+    "items": [
+      {
+        "prompt": "What is the main purpose of the notice?",
+        "options": [
+          "To introduce a charge for spare parts",
+          "To announce a temporary change of venue",
+          "To recruit people who can repair lifts",
+          "To cancel the next repair session"
+        ],
+        "answer": "To announce a temporary change of venue",
+        "explanation": "Кафе состоится в субботу. Из-за обслуживания лифта встречу перенесли в art studio."
+      },
+      {
+        "prompt": "Rae booked last week and wants help with a lamp. What should she do?",
+        "options": [
+          "Email the studio to confirm before noon",
+          "Wait until Oak Hall opens again",
+          "Bring her lamp to the art studio on Saturday",
+          "Buy a new tool before attending"
+        ],
+        "answer": "Bring her lamp to the art studio on Saturday",
+        "explanation": "Лампы входят в список, а прежняя бронь действует и в новой студии. Дедлайн относится к новым посетителям."
+      }
+    ]
+  }
+}

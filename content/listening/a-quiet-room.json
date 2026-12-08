@@ -1,0 +1,60 @@
+{
+  "id": "starter-a-quiet-room",
+  "type": "academic_talk",
+  "section": "listening",
+  "cefr": "B2",
+  "topic": "Why a room sounds different",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": "Imagine clapping once in an empty classroom. You may hear the sound hang in the air. Now imagine the same clap after a thick curtain is drawn across one wall. The sound may die away sooner. To understand why, think about what happens after the original clap reaches a surface. A hard, smooth wall sends much of the sound back into the room. It can then reach another wall and return again. A thick curtain absorbs some of that energy each time the sound reaches it. Notice that the curtain doesn’t need to cover every surface to make a difference. In a classroom this matters because reflections from one word can still be reaching listeners as the next word begins. Shortening those reflections can make an explanation easier to follow, even when the teacher speaks at exactly the same volume.",
+    "items": [
+      {
+        "prompt": "What is the talk mainly about?",
+        "options": [
+          "How teachers can speak louder",
+          "How sound reflections affect speech in a room",
+          "Why all classrooms should have the same size",
+          "How to measure the pitch of a clap"
+        ],
+        "answer": "How sound reflections affect speech in a room",
+        "explanation": "Пример с хлопком вводит отражения звука. В конце лектор связывает их с разборчивостью речи."
+      },
+      {
+        "prompt": "According to the speaker, what does a thick curtain do?",
+        "options": [
+          "It raises the pitch of each word.",
+          "It prevents the original sound from reaching listeners.",
+          "It absorbs some of the sound energy.",
+          "It makes the opposite wall smoother."
+        ],
+        "answer": "It absorbs some of the sound energy.",
+        "explanation": "Часть энергии поглощается при каждом попадании звука на штору."
+      },
+      {
+        "prompt": "Why does the speaker ask listeners to imagine the same clap twice?",
+        "options": [
+          "To compare environments while keeping the sound source similar",
+          "To show that listeners get tired of a repeated sound",
+          "To compare two teachers’ voices",
+          "To explain how a curtain is manufactured"
+        ],
+        "answer": "To compare environments while keeping the sound source similar",
+        "explanation": "Меняется покрытие стены. Хлопок служит одной и той же отправной точкой для сравнения."
+      },
+      {
+        "prompt": "What can be inferred about a classroom with strong reflections?",
+        "options": [
+          "Students can hear only the first word.",
+          "Speaking more softly always solves the problem.",
+          "Every surface must be covered before speech improves.",
+          "Parts of successive words can overlap for the listener."
+        ],
+        "answer": "Parts of successive words can overlap for the listener.",
+        "explanation": "Отражение предыдущего слова может дойти в момент произнесения следующего."
+      }
+    ]
+  }
+}

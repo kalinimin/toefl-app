@@ -1,0 +1,59 @@
+{
+  "id": "starter-campus-questions",
+  "type": "build_sentence",
+  "section": "writing",
+  "cefr": "B1",
+  "topic": "Questions at the student desk",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте первую реплику. Нажимайте на фрагменты в нужном порядке, чтобы составить ответ собеседника.",
+    "items": [
+      {
+        "prompt": "The workshop starts tomorrow.\nAsk about the starting time.",
+        "pieces": [
+          "the workshop",
+          "does",
+          "start?",
+          "What time"
+        ],
+        "answer": "What time does the workshop start?",
+        "explanation": "В прямом вопросе о расписании does стоит перед подлежащим. После него start сохраняет начальную форму."
+      },
+      {
+        "prompt": "Someone left a blue folder here.\nAsk who owns it.",
+        "pieces": [
+          "this folder",
+          "belong to?",
+          "Who",
+          "does"
+        ],
+        "answer": "Who does this folder belong to?",
+        "explanation": "Who заменяет дополнение после to. Подлежащее this folder остаётся после does."
+      },
+      {
+        "prompt": "I can show you the new studio.\nTell the guide what you would like to see.",
+        "pieces": [
+          "is kept.",
+          "where",
+          "I’d like to see",
+          "the equipment"
+        ],
+        "answer": "I’d like to see where the equipment is kept.",
+        "explanation": "В косвенном вопросе после where используется порядок утверждения: the equipment is kept."
+      },
+      {
+        "prompt": "I missed the last bus.\nExplain why you walked home.",
+        "pieces": [
+          "had already left.",
+          "because",
+          "I walked home",
+          "the last bus"
+        ],
+        "answer": "I walked home because the last bus had already left.",
+        "explanation": "Because вводит причину. Had already left показывает, что автобус уехал раньше другого события в прошлом."
+      }
+    ]
+  }
+}

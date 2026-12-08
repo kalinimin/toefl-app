@@ -1,0 +1,25 @@
+{
+  "id": "starter-repair-grants",
+  "type": "academic_discussion",
+  "section": "writing",
+  "cefr": "C1",
+  "topic": "A city grant for repairs",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Отведите 10 минут на чтение и ответ. Напишите по-английски не менее 100 слов: сформулируйте позицию, откликнитесь на реплику участника и добавьте собственный аргумент с примером.",
+    "passage": "Professor Shah: A city can spend its environmental grant on repair vouchers for residents or on repair classes at community centers. Which would produce a more lasting benefit?\n\nJune: A voucher saves an item from being thrown away today, even if the owner has no repair skills.\n\nMarco: A class lets one person fix several items over the years. That seems a better use of a small grant.",
+    "items": [
+      {
+        "prompt": "Post your view on how the city should use the grant.",
+        "model": "I would fund classes, provided that the city makes it easy for people to attend. Marco is right that a skill can be used repeatedly, but that advantage disappears if the only class meets during working hours. A neighborhood center could offer short evening sessions in which residents bring one broken item. In that arrangement, June’s concern about immediate waste is also addressed because a participant might take home a working lamp that very night. There is a limit to the idea: some repairs require specialist equipment. For those cases the instructor could help residents decide whether a professional repair is worthwhile. That judgment would remain useful even when people cannot do the work themselves.",
+        "checklist": [
+          "Сравните долгосрочную пользу вариантов по одному понятному критерию.",
+          "Добавьте конкретное условие, при котором ваше предложение сработает.",
+          "Проверьте, что оговорка уточняет позицию. В образце случай со специальным оборудованием ограничивает обещанную пользу занятий."
+        ]
+      }
+    ]
+  }
+}

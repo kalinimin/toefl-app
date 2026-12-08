@@ -1,0 +1,61 @@
+{
+  "id": "starter-project-replies",
+  "type": "build_sentence",
+  "section": "writing",
+  "cefr": "B2",
+  "topic": "Replying to a project partner",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прочитайте первую реплику. Нажимайте на фрагменты в нужном порядке, чтобы составить ответ собеседника.",
+    "items": [
+      {
+        "prompt": "Will we finish the report tonight?\nState the condition that would make that possible.",
+        "pieces": [
+          "we receive",
+          "We can finish",
+          "the final figures.",
+          "provided that"
+        ],
+        "answer": "We can finish provided that we receive the final figures.",
+        "explanation": "Provided that вводит условие. После него для реального будущего условия достаточно present simple."
+      },
+      {
+        "prompt": "Did the technician show you a microscope?\nIdentify the one you tested.",
+        "pieces": [
+          "the technician",
+          "that",
+          "The microscope",
+          "was the one",
+          "we tested.",
+          "showed us"
+        ],
+        "answer": "The microscope that the technician showed us was the one we tested.",
+        "explanation": "That the technician showed us уточняет, какой микроскоп имеется в виду. Основное сказуемое — was."
+      },
+      {
+        "prompt": "Should we ask Mara to chair the meeting?\nExplain why you already invited her.",
+        "pieces": [
+          "had led",
+          "I invited her",
+          "a similar meeting.",
+          "because she"
+        ],
+        "answer": "I invited her because she had led a similar meeting.",
+        "explanation": "Опыт предшествовал приглашению, поэтому had led относится к более раннему событию."
+      },
+      {
+        "prompt": "Why did you request an extra copy?\nExplain your precaution.",
+        "pieces": [
+          "the original",
+          "in case",
+          "got damaged.",
+          "I requested one"
+        ],
+        "answer": "I requested one in case the original got damaged.",
+        "explanation": "In case вводит возможную неприятность, на случай которой заранее приняли меру."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "foundation-14-room-for-ideas",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 7 · Длинное предложение по частям",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "В длинной фразе найдите основной глагол. На время пропустите пояснение с who или that, затем верните его и уточните смысл.",
+    "passage": "The students who worked in the old computer room last year remember its narrow desks. The new room has tables that can be moved into small groups. This makes pair work easier. Some students still prefer the old room for individual work because each desk faced a wall. For them, fewer distractions mattered more than flexible furniture.",
+    "items": [
+      {
+        "prompt": "What does “This” refer to?",
+        "options": [
+          "Working alone facing a wall",
+          "Being able to move tables into groups",
+          "Remembering narrow desks"
+        ],
+        "answer": "Being able to move tables into groups",
+        "explanation": "Ищем идею непосредственно перед This. Перестановка столов облегчает работу в парах."
+      },
+      {
+        "prompt": "A distraction is something that ___.",
+        "options": [
+          "takes your attention away from your work",
+          "gives you more space for your books",
+          "helps you remember instructions"
+        ],
+        "answer": "takes your attention away from your work",
+        "explanation": "Здесь взгляд в стену помогал сосредоточиться. По этому контрасту можно понять fewer distractions."
+      },
+      {
+        "prompt": "In “The students who worked there remember its narrow desks,” what is the main verb?",
+        "options": [
+          "worked",
+          "narrow",
+          "remember"
+        ],
+        "answer": "remember",
+        "explanation": "Если временно убрать who worked there, остаётся The students remember its narrow desks."
+      },
+      {
+        "prompt": "Опишите людей, которым нужна тишина.",
+        "pieces": [
+          "need silence",
+          "who",
+          "Students",
+          "can work here."
+        ],
+        "answer": "Students who need silence can work here.",
+        "explanation": "Who need silence уточняет группу студентов. Основа — Students can work here."
+      },
+      {
+        "prompt": "Объедините фразы I use a notebook. It fits in my bag. Затем напишите похожее предложение о своей вещи.",
+        "model": "I use a notebook that fits in my bag. I also keep a pen that writes in two colors.",
+        "checklist": [
+          "That относится к вещи сразу перед ним?",
+          "Проверьте -s у глагола, если речь об одной вещи."
+        ]
+      },
+      {
+        "prompt": "Describe a place that helps you concentrate. Объясните, кому оно подойдёт и какая деталь там особенно полезна. Ответьте на уточнение “What would you change?” — до 45 секунд.",
+        "model": "I like a small room that looks out on the garden. People who study alone can work there without hearing conversations. I use the table near the window because there is plenty of light. I would add one more chair for a friend.",
+        "checklist": [
+          "Можно выделить основную мысль даже без части с who или that?",
+          "Вы назвали деталь и объяснили, чем она помогает?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

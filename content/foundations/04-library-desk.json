@@ -1,0 +1,74 @@
+{
+  "id": "foundation-04-library-desk",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 2 · Взять или одолжить?",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "При чтении письма следите, кому принадлежит предмет и кто его возвращает. В конце разыграйте разговор со стойкой выдачи.",
+    "passage": "Hi Lily, I borrowed a camera from the media desk yesterday. It is due on Friday, but our class trip is on Saturday. The assistant said I could keep it for the weekend if nobody else needed it. I have to call on Friday morning to check. Until then, please don’t promise the group any photos. — Ben",
+    "items": [
+      {
+        "prompt": "Why does Ben ask Lily to wait?",
+        "options": [
+          "The trip might move to Friday morning.",
+          "The assistant has already lent the camera to Lily.",
+          "He does not yet know if he can keep the camera."
+        ],
+        "answer": "He does not yet know if he can keep the camera.",
+        "explanation": "If вводит условие. Разрешение на выходные пока зависит от того, понадобится ли камера другому человеку."
+      },
+      {
+        "prompt": "Your pen is broken. You ask a friend, “Could I ___ yours?”",
+        "options": [
+          "return",
+          "borrow",
+          "lend"
+        ],
+        "answer": "borrow",
+        "explanation": "Borrow — взять у другого. Тот, кто даёт ручку, может сказать I can lend you mine."
+      },
+      {
+        "prompt": "Yesterday the desk ___ me a camera.",
+        "options": [
+          "lent",
+          "borrow",
+          "lending"
+        ],
+        "answer": "lent",
+        "explanation": "Стойка выдала камеру Бену. В прошедшем времени lend → lent."
+      },
+      {
+        "prompt": "Попросите разрешения оставить книгу до пятницы.",
+        "pieces": [
+          "the book",
+          "until Friday?",
+          "Could I",
+          "keep"
+        ],
+        "answer": "Could I keep the book until Friday?",
+        "explanation": "Could I + глагол выражает просьбу. Until Friday обозначает конец периода."
+      },
+      {
+        "prompt": "Вы взяли у друга зарядку. Напишите ему две фразы: когда вы её взяли и когда можете вернуть. Используйте borrowed и return.",
+        "model": "I borrowed your charger yesterday. I can return it after class today.",
+        "checklist": [
+          "Вы указали, кому принадлежит зарядка?",
+          "После can стоит начальная форма return?"
+        ]
+      },
+      {
+        "prompt": "Представьте разговор со стойкой выдачи. Попросите ноутбук, назовите причину и уточните срок возврата. Затем ответьте за сотрудника. Ориентир — 30 секунд.",
+        "model": "Could I borrow a laptop for my presentation? My own laptop is at home. When do I need to return it? — You can keep it until four. Please bring it back to this desk.",
+        "checklist": [
+          "Понятно, кто берёт ноутбук и кто его выдаёт?",
+          "Задайте вопрос о сроке другими словами."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

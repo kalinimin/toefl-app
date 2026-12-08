@@ -1,0 +1,74 @@
+{
+  "id": "foundation-13-book-journey",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 7 · Кто выполняет действие?",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Проследите за одной вещью на каждом этапе процесса. Найдите формы is или are + причастие и скажите, что происходит с вещью.",
+    "passage": "When books arrive at the campus exchange, a volunteer checks the pages. Books in good condition are placed on the shelves. Damaged books are kept in a separate box until Friday. An art teacher takes the box and uses the paper in class. Visitors sometimes think that the books in the box are for sale, so the exchange now puts a sign on it.",
+    "items": [
+      {
+        "prompt": "Why is there a sign on the box?",
+        "options": [
+          "The teacher needs to know the price.",
+          "Volunteers cannot find the shelves.",
+          "Some visitors misunderstand what the box is for."
+        ],
+        "answer": "Some visitors misunderstand what the box is for.",
+        "explanation": "Последнее предложение называет ошибочное предположение посетителей. Коробку забирает преподаватель."
+      },
+      {
+        "prompt": "A used bicycle is in good condition. This tells you ___.",
+        "options": [
+          "it is cheap to buy",
+          "it is still in good shape",
+          "it has never been used"
+        ],
+        "answer": "it is still in good shape",
+        "explanation": "In good condition описывает состояние вещи. О цене и новизне это сочетание ничего не сообщает."
+      },
+      {
+        "prompt": "Choose the description of a regular process.",
+        "options": [
+          "The books are checked every week.",
+          "The books is checked every week.",
+          "The books are check every week."
+        ],
+        "answer": "The books are checked every week.",
+        "explanation": "Во множественном числе используем are. Для действия над книгами нужен past participle — checked."
+      },
+      {
+        "prompt": "Объясните, где хранятся карты.",
+        "pieces": [
+          "in the office.",
+          "are",
+          "The maps",
+          "kept"
+        ],
+        "answer": "The maps are kept in the office.",
+        "explanation": "Keep → kept. В центре внимания карты, поэтому уместна форма are kept."
+      },
+      {
+        "prompt": "Волонтёр раздаёт билеты у двери. Опишите процесс двумя способами, начав один раз с A volunteer и второй раз с Tickets.",
+        "model": "A volunteer gives out tickets at the door. Tickets are given out at the door.",
+        "checklist": [
+          "Оба предложения передают одно действие и место?",
+          "Во второй фразе использованы are и given?"
+        ]
+      },
+      {
+        "prompt": "Explain how an item is borrowed or returned at a place you know. Опишите три шага за 40 секунд. Укажите, что происходит с предметом, и одно правило для посетителя.",
+        "model": "At our sports desk you show your card first. Your name is written in a book, and you get a ball. After the game you bring it back to the same desk. The ball is checked before the desk closes.",
+        "checklist": [
+          "Слушатель может выполнить действия по порядку?",
+          "Есть хотя бы одно предложение о том, что происходит с предметом?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

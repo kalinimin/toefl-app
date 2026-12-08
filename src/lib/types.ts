@@ -1,7 +1,7 @@
 // Типы заданий и общая «шапка» JSON-файла задания.
 // Спецификация: документ «TOEFL-тренажёр: спецификация заданий и шаблоны».
 
-export type Section = 'reading' | 'listening' | 'writing' | 'speaking';
+export type Section = 'reading' | 'listening' | 'writing' | 'speaking' | 'foundations';
 
 export type TaskType =
   | 'complete_the_words'
@@ -15,7 +15,8 @@ export type TaskType =
   | 'write_email'
   | 'academic_discussion'
   | 'listen_repeat'
-  | 'interview';
+  | 'interview'
+  | 'foundation_lesson';
 
 export type Cefr = 'A2' | 'B1' | 'B2' | 'C1';
 
@@ -49,6 +50,7 @@ export const SECTIONS: { id: Section; title: string; subtitle: string }[] = [
   { id: 'listening', title: 'Listening', subtitle: 'Аудирование' },
   { id: 'writing', title: 'Writing', subtitle: 'Письмо' },
   { id: 'speaking', title: 'Speaking', subtitle: 'Говорение' },
+  { id: 'foundations', title: 'Грамматика и лексика', subtitle: 'От чтения к разговору · B1 · 30 минут в день' },
 ];
 
 export const TASK_TYPES: Record<
@@ -67,6 +69,7 @@ export const TASK_TYPES: Record<
   academic_discussion: { section: 'writing', title: 'Write for an Academic Discussion', ready: false, plannedWeek: 4 },
   listen_repeat: { section: 'speaking', title: 'Listen and Repeat', ready: false, plannedWeek: 3 },
   interview: { section: 'speaking', title: 'Take an Interview', ready: false, plannedWeek: 5 },
+  foundation_lesson: { section: 'foundations', title: 'Уроки по неделям', ready: true, plannedWeek: 1 },
 };
 
 export function isTaskType(value: unknown): value is TaskType {

@@ -1,0 +1,245 @@
+{
+  "updated": "2026-11-20",
+  "tasks": [
+    {
+      "id": "starter-seed-shadows",
+      "path": "reading/seed-shadows.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-sound-maps",
+      "path": "reading/sound-maps.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-repair-cafe",
+      "path": "reading/repair-cafe.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-archive-booking",
+      "path": "reading/archive-booking.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-counting-bikes",
+      "path": "reading/counting-bikes.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-museum-labels",
+      "path": "reading/museum-labels.json",
+      "version": 1,
+      "cefr": "C1"
+    },
+    {
+      "id": "starter-at-the-help-desk",
+      "path": "listening/at-the-help-desk.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-between-classes",
+      "path": "listening/between-classes.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-poster-session",
+      "path": "listening/poster-session.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-survey-pilot",
+      "path": "listening/survey-pilot.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-garden-volunteers",
+      "path": "listening/garden-volunteers.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-reserve-shelf",
+      "path": "listening/reserve-shelf.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-a-quiet-room",
+      "path": "listening/a-quiet-room.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-lost-receipts",
+      "path": "listening/lost-receipts.json",
+      "version": 1,
+      "cefr": "C1"
+    },
+    {
+      "id": "starter-campus-questions",
+      "path": "writing/campus-questions.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-project-replies",
+      "path": "writing/project-replies.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-field-trip-email",
+      "path": "writing/field-trip-email.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-caption-email",
+      "path": "writing/caption-email.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-shared-workshop",
+      "path": "writing/shared-workshop.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-repair-grants",
+      "path": "writing/repair-grants.json",
+      "version": 1,
+      "cefr": "C1"
+    },
+    {
+      "id": "starter-studio-tour",
+      "path": "speaking/studio-tour.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-archive-tour",
+      "path": "speaking/archive-tour.json",
+      "version": 1,
+      "cefr": "B2"
+    },
+    {
+      "id": "starter-learning-a-skill",
+      "path": "speaking/learning-a-skill.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "starter-public-spaces",
+      "path": "speaking/public-spaces.json",
+      "version": 1,
+      "cefr": "C1"
+    },
+    {
+      "id": "foundation-01-routine",
+      "path": "foundations/01-routine.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-02-asking",
+      "path": "foundations/02-asking.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-03-missed-bus",
+      "path": "foundations/03-missed-bus.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-04-library-desk",
+      "path": "foundations/04-library-desk.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-05-lunch",
+      "path": "foundations/05-lunch.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-06-quiet-route",
+      "path": "foundations/06-quiet-route.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-07-open-afternoon",
+      "path": "foundations/07-open-afternoon.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-08-rules",
+      "path": "foundations/08-rules.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-09-first-shift",
+      "path": "foundations/09-first-shift.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-10-since-monday",
+      "path": "foundations/10-since-monday.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-11-study-partners",
+      "path": "foundations/11-study-partners.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-12-evening-classes",
+      "path": "foundations/12-evening-classes.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-13-book-journey",
+      "path": "foundations/13-book-journey.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-14-room-for-ideas",
+      "path": "foundations/14-room-for-ideas.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-15-shared-bikes",
+      "path": "foundations/15-shared-bikes.json",
+      "version": 1,
+      "cefr": "B1"
+    },
+    {
+      "id": "foundation-16-final-interview",
+      "path": "foundations/16-final-interview.json",
+      "version": 1,
+      "cefr": "B1"
+    }
+  ]
+}

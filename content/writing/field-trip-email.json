@@ -1,0 +1,25 @@
+{
+  "id": "starter-field-trip-email",
+  "type": "write_email",
+  "section": "writing",
+  "cefr": "B1",
+  "topic": "Changing a field-trip booking",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Отведите 7 минут на чтение и письмо. Напишите адресату по-английски, выполнив все три пункта. После ответа сравните письмо с образцом и отредактируйте одну фразу.",
+    "passage": "You signed up for the Friday morning geology trip. Your laboratory class has just been moved to that morning. The same trip also runs on Saturday. Write to Ms. Cole, the trip coordinator.\n\n• Identify your booking and explain the conflict.\n• Ask whether you can join the Saturday group.\n• Offer a practical next step if Saturday is full.",
+    "items": [
+      {
+        "prompt": "Write your email to Ms. Cole.",
+        "model": "Dear Ms. Cole,\n\nI signed up for Friday morning’s geology trip, but my laboratory class has just been moved to that morning. Attendance at the lab is required. Would it be possible to move my booking to the Saturday group?\n\nIf that group is already full, please put my name on the waiting list. I can confirm at short notice by email. Please let me know whether I should keep my Friday booking until I hear from you.\n\nThank you for your help,\nMina Lee",
+        "checklist": [
+          "Проверьте, поймёт ли координатор, какую бронь искать и почему возник конфликт.",
+          "Найдите в письме отдельную вежливую просьбу о субботней группе.",
+          "Подчеркните запасной вариант, на который адресат может ответить. В образце это список ожидания."
+        ]
+      }
+    ]
+  }
+}

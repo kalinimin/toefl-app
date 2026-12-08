@@ -69,6 +69,8 @@ export async function setKv(db: SQLiteDatabase, key: string, value: string): Pro
 
 export interface TaskRow {
   id: string;
+  topic?: string;
+  practice?: number;
   type: string;
   section: Section;
   cefr: string;
@@ -87,6 +89,8 @@ export async function countBySection(db: SQLiteDatabase): Promise<Record<string,
 export async function listTasks(db: SQLiteDatabase, section: Section): Promise<TaskRow[]> {
   return db.getAllAsync<TaskRow>(
     `SELECT t.id, t.type, t.section, t.cefr, t.version,
+            json_extract(t.json, '$.topic') AS topic,
+            json_extract(t.json, '$.content.format') = 'practice-v1' AS practice,
             COUNT(r.id) AS attempts,
             MAX(r.score / r.max_score) AS best
        FROM tasks t

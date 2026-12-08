@@ -1,0 +1,51 @@
+{
+  "id": "starter-between-classes",
+  "type": "choose_response",
+  "section": "listening",
+  "cefr": "B2",
+  "topic": "Between classes",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Прослушайте реплику и выберите естественный ответ. Сначала определите, что делает собеседник: предлагает помощь, просит об услуге или уточняет информацию.",
+    "items": [
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "The hall has three exits.",
+          "The tickets were cheaper last year.",
+          "I gave the talk yesterday.",
+          "Good point. Let’s check the room number."
+        ],
+        "answer": "Good point. Let’s check the room number.",
+        "explanation": "Собеседник сомневается в месте встречи. Предложение проверить аудиторию отвечает на это сомнение.",
+        "audio": "Are you sure the guest talk is in this hall? It looks completely empty."
+      },
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "I can bring your copy when I go.",
+          "No, the library has a clock.",
+          "I usually read after dinner.",
+          "The cover is dark blue."
+        ],
+        "answer": "I can bring your copy when I go.",
+        "explanation": "Фраза связывает срок возврата книги с тем, что слушатель всё равно идёт в библиотеку. Ответ подхватывает подразумеваемую просьбу.",
+        "audio": "You’re heading to the library anyway, aren’t you? My book’s due today."
+      },
+      {
+        "prompt": "Which response fits best?",
+        "options": [
+          "Yes, both windows are open.",
+          "I see. Then we should submit it tonight.",
+          "She speaks very quickly.",
+          "The deadline is printed in green."
+        ],
+        "answer": "I see. Then we should submit it tonight.",
+        "explanation": "Moved up означает перенос на более ранний срок. Ответ учитывает, что времени стало меньше.",
+        "audio": "The coordinator just moved the deadline up by two days."
+      }
+    ]
+  }
+}

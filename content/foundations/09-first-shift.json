@@ -1,0 +1,74 @@
+{
+  "id": "foundation-09-first-shift",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 5 · Опыт и конкретный случай",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "При чтении найдите слова, которые отделяют прошлый опыт вообще от законченного события. Затем расскажите о своём первом опыте.",
+    "passage": "Nina has helped at several school events, but yesterday was her first day at the town theatre. She showed visitors to their seats. At first she was nervous because she didn’t know the building. After the first show, a colleague drew a small map for her. Nina wants to work there again.",
+    "items": [
+      {
+        "prompt": "What made Nina’s new job difficult at first?",
+        "options": [
+          "She was unfamiliar with the building.",
+          "She had never helped at any event.",
+          "Nobody came to the show."
+        ],
+        "answer": "She was unfamiliar with the building.",
+        "explanation": "First day at the town theatre относится к конкретному месту. Школьный опыт у Нины уже был."
+      },
+      {
+        "prompt": "You put someone’s name on a list of people who offer to help for free. That person is a ___.",
+        "options": [
+          "customer",
+          "visitor",
+          "volunteer"
+        ],
+        "answer": "volunteer",
+        "explanation": "A volunteer — доброволец. To volunteer at an event — помогать на мероприятии по своей воле."
+      },
+      {
+        "prompt": "Which pair is natural?",
+        "options": [
+          "I have help at events before. I helping last Friday.",
+          "I have helped at events before. I helped at a concert last Friday.",
+          "I have helped at a concert last Friday. I help yesterday."
+        ],
+        "answer": "I have helped at events before. I helped at a concert last Friday.",
+        "explanation": "Опыт без законченной даты — have helped. С last Friday берём Past Simple."
+      },
+      {
+        "prompt": "Спросите об опыте выступления на сцене.",
+        "pieces": [
+          "on stage?",
+          "ever",
+          "Have you",
+          "spoken"
+        ],
+        "answer": "Have you ever spoken on stage?",
+        "explanation": "После have нужен past participle: speak → spoke → spoken."
+      },
+      {
+        "prompt": "Напишите об опыте посещения необычного места, а затем о конкретном визите. Можно придумать детали.",
+        "model": "I have visited a science museum twice. Last winter I tried an experiment there with my sister.",
+        "checklist": [
+          "В предложении о конкретном визите указан законченный момент?",
+          "Проверьте форму глагола после have."
+        ]
+      },
+      {
+        "prompt": "Have you ever helped someone learn something? Ответьте, опишите один случай и его результат. Если такого опыта мало, расскажите, чему кто-то научил вас. Говорите 35 секунд.",
+        "model": "Yes, I have helped my cousin with English. Last month we practiced questions together. At first she read every word from her notebook. By the end she could ask me three questions on her own.",
+        "checklist": [
+          "Есть переход от общего опыта к конкретному случаю?",
+          "Слушатель поймёт, что изменилось к концу?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

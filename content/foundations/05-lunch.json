@@ -1,0 +1,74 @@
+{
+  "id": "foundation-05-lunch",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 3 · Количество и покупки",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Найдите в тексте ограничение, из-за которого меняется выбор. Примените much и many в разговоре о еде.",
+    "passage": "Our study group usually buys lunch at the café. This week we want to make soup together. We have plenty of rice and a few carrots, but there isn’t much time before class. Ana suggests cooking the rice at home first. That way, we only need to heat it with the vegetables at school.",
+    "items": [
+      {
+        "prompt": "What problem does Ana’s idea solve?",
+        "options": [
+          "The café has run out of lunch.",
+          "The group has little time to cook at school.",
+          "The group has no rice."
+        ],
+        "answer": "The group has little time to cook at school.",
+        "explanation": "Причина следует после but: мало времени. Риса уже достаточно."
+      },
+      {
+        "prompt": "We have plenty of rice means we have ___.",
+        "options": [
+          "more than enough rice",
+          "almost no rice",
+          "several kinds of rice"
+        ],
+        "answer": "more than enough rice",
+        "explanation": "Plenty of говорит о достаточном количестве. Оно не указывает на разнообразие."
+      },
+      {
+        "prompt": "Which question fits before you buy vegetables?",
+        "options": [
+          "How much carrots do we need?",
+          "How many rice do we need?",
+          "How many carrots do we need?"
+        ],
+        "answer": "How many carrots do we need?",
+        "explanation": "Carrots можно посчитать поштучно, поэтому many. Rice обычно употребляется как неисчисляемое."
+      },
+      {
+        "prompt": "Скажите, что до занятия осталось немного времени.",
+        "pieces": [
+          "much time",
+          "We",
+          "before class.",
+          "don’t have"
+        ],
+        "answer": "We don’t have much time before class.",
+        "explanation": "В отрицании much естественно сочетается с time."
+      },
+      {
+        "prompt": "Составьте два вопроса для общего ужина. Спросите о количестве яиц и о количестве молока.",
+        "model": "How many eggs do we need? How much milk do we have?",
+        "checklist": [
+          "В вопросе о яйцах стоит many и множественное число?",
+          "Вопрос о молоке начинается с How much?"
+        ]
+      },
+      {
+        "prompt": "Plan a simple lunch with a friend. Назовите два продукта, скажите, чего хватает, и задайте вопрос о покупках. Говорите 30 секунд.",
+        "model": "Let’s make sandwiches before class. We have plenty of cheese, but we only have two tomatoes. How many people are coming? We might need to buy more bread, too.",
+        "checklist": [
+          "Удалось назвать и количество, и причину покупки?",
+          "Повторите с другими продуктами, сохранив вопрос."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

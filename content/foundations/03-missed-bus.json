@@ -1,0 +1,74 @@
+{
+  "id": "foundation-03-missed-bus",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 2 · История в прошедшем времени",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Проследите за порядком событий. Затем расскажите короткую историю, используя прошедшее время.",
+    "passage": "On Monday, Sam missed his usual bus. He walked to the next stop and checked the timetable. The next bus was twenty minutes away, so he called his teacher. A classmate drove past and offered him a ride. Sam reached the classroom just before the lesson started.",
+    "items": [
+      {
+        "prompt": "Why did Sam call his teacher?",
+        "options": [
+          "He expected to be late.",
+          "He had left the timetable at school.",
+          "He wanted to give a classmate a ride."
+        ],
+        "answer": "He expected to be late.",
+        "explanation": "Sam позвонил до встречи с однокурсником. Тогда он ожидал автобус ещё двадцать минут."
+      },
+      {
+        "prompt": "Maya drove me to the station. She ___.",
+        "options": [
+          "missed her stop",
+          "caught a train",
+          "gave me a ride"
+        ],
+        "answer": "gave me a ride",
+        "explanation": "Give someone a ride — подвезти кого-то. Прошедшая форма give — gave."
+      },
+      {
+        "prompt": "Yesterday I ___ the wrong bus and walked back.",
+        "options": [
+          "taken",
+          "took",
+          "take"
+        ],
+        "answer": "took",
+        "explanation": "Yesterday задаёт законченное время. У take форма Past Simple — took."
+      },
+      {
+        "prompt": "Спросите собеседника, как он добрался домой.",
+        "pieces": [
+          "get",
+          "How",
+          "home?",
+          "did you"
+        ],
+        "answer": "How did you get home?",
+        "explanation": "Прошедшее время уже отмечено в did, поэтому далее get."
+      },
+      {
+        "prompt": "Опишите небольшую задержку. Напишите, что случилось и что вы сделали потом. Используйте два разных глагола в Past Simple.",
+        "model": "Yesterday I left my notebook at home. I called my sister and she brought it to the station.",
+        "checklist": [
+          "Вы указали, когда это произошло?",
+          "Проверьте прошедшие формы двух глаголов."
+        ]
+      },
+      {
+        "prompt": "Tell a friend about a journey that did not go as planned. За 30 секунд назовите план, проблему и исход. Затем ответьте на уточнение: How did you feel?",
+        "model": "I wanted to take the bus to my cousin’s house. I missed it, so I walked to the station and took a train. I arrived a little late, but I felt happy because we still had time for dinner.",
+        "checklist": [
+          "Слушатель может восстановить порядок событий?",
+          "Расскажите ещё раз, добавив одну деталь о месте."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

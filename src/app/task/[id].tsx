@@ -1,11 +1,11 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Button, Card, Screen, T } from '../../components/ui';
+import { PracticePlayer } from '../../components/practice-player';
+import { isPracticeContent } from '../../lib/practice';
 import { useStorage } from '../../lib/storage';
 import { TASK_TYPES, type TaskFile } from '../../lib/types';
 
-// Здесь по типу задания будет подключаться нужный «плеер».
-// Пока модули не готовы, экран показывает содержимое задания для проверки загрузки.
 export default function TaskScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   return <TaskDetails key={id} id={id} />;
@@ -37,6 +37,7 @@ function TaskDetails({ id }: { id: string }) {
     );
   }
 
+  if (isPracticeContent(task.content)) return <PracticePlayer task={task} content={task.content} />;
   const meta = TASK_TYPES[task.type];
 
   return (

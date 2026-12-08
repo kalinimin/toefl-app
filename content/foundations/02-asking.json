@@ -1,0 +1,74 @@
+{
+  "id": "foundation-02-asking",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 1 · Как задать вопрос",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Найдите в сообщении, что уже известно и о чём придётся спросить. Потренируйтесь менять прямой вопрос на вежливый.",
+    "passage": "Our art club meets on Wednesdays. Next week we are trying a new room. The message gives the building name but no room number. To join us, send your name to the club secretary by Monday. You can visit once before you decide to become a member.",
+    "items": [
+      {
+        "prompt": "What information is missing?",
+        "options": [
+          "The deadline for sending your name",
+          "The room number",
+          "The day of the meeting"
+        ],
+        "answer": "The room number",
+        "explanation": "В тексте есть Wednesdays и by Monday. Слово but вводит недостающую деталь."
+      },
+      {
+        "prompt": "I want my name on the list before Monday. I need to ___.",
+        "options": [
+          "sign up",
+          "show up",
+          "give up"
+        ],
+        "answer": "sign up",
+        "explanation": "Sign up — записаться, show up — прийти, give up — отказаться или сдаться."
+      },
+      {
+        "prompt": "Could you tell me ___?",
+        "options": [
+          "where does the club meet",
+          "where meets the club",
+          "where the club meets"
+        ],
+        "answer": "where the club meets",
+        "explanation": "После Could you tell me сохраняем подлежащее перед глаголом: where the club meets."
+      },
+      {
+        "prompt": "Соберите прямой вопрос о начале встречи.",
+        "pieces": [
+          "the meeting",
+          "What time",
+          "start?",
+          "does"
+        ],
+        "answer": "What time does the meeting start?",
+        "explanation": "В прямом вопросе does стоит перед the meeting, а start употребляется без -s."
+      },
+      {
+        "prompt": "Напишите прямой вопрос о цене курса. Затем задайте тот же вопрос вежливо, начиная с Could you tell me.",
+        "model": "How much does the course cost? Could you tell me how much the course costs?",
+        "checklist": [
+          "В прямом вопросе есть does и cost?",
+          "Внутри вежливого вопроса стоит the course costs?"
+        ]
+      },
+      {
+        "prompt": "Вы звоните в другой клуб. Поздоровайтесь, скажите, что хотите записаться, и задайте два вопроса о встрече. Говорите 20–30 секунд.",
+        "model": "Hello! I’d like to sign up for the film club. What time does the first meeting start? Could you tell me which room we need? I have a class until five.",
+        "checklist": [
+          "Прозвучали просьба и два разных вопроса?",
+          "Повторите разговор, заменив film club на клуб по вашему интересу."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

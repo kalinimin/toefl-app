@@ -1,0 +1,74 @@
+{
+  "id": "foundation-15-shared-bikes",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 8 · Что действительно показывает текст?",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Контроль чтения. Отделите наблюдаемый результат от возможной причины. Затем объясните результат своими словами, используя сравнение и осторожный вывод.",
+    "passage": "A college put ten shared bikes near the station in April. In May the bikes were used on sixty trips. In June they were used on ninety trips. The manager said that more people might be cycling to college. A student pointed out that one person can use a bike several times. The college counted trips but did not ask riders for their names. It plans to ask riders about their journeys next month.",
+    "items": [
+      {
+        "prompt": "Which conclusion is supported by the numbers?",
+        "options": [
+          "The bikes made more trips in June than in May.",
+          "Thirty new people started cycling in June.",
+          "Every rider made more trips in June."
+        ],
+        "answer": "The bikes made more trips in June than in May.",
+        "explanation": "Два числа относятся к trips. Без данных об отдельных людях нельзя определить число новых велосипедистов."
+      },
+      {
+        "prompt": "The number of trips increased. Which phrase means the same thing?",
+        "options": [
+          "ran out",
+          "stayed the same",
+          "went up"
+        ],
+        "answer": "went up",
+        "explanation": "Go up — увеличиться, stay the same — остаться без изменений. Указывайте, какой показатель меняется."
+      },
+      {
+        "prompt": "Choose the sentence that leaves the cause open.",
+        "options": [
+          "Every new trip proves there was a new rider.",
+          "The same riders might have used the bikes more often.",
+          "The same riders definitely used the bikes more often."
+        ],
+        "answer": "The same riders might have used the bikes more often.",
+        "explanation": "Might передаёт возможное объяснение. Definitely и proves заявляют большую уверенность, чем позволяют данные."
+      },
+      {
+        "prompt": "Сравните результаты двух месяцев.",
+        "pieces": [
+          "in June",
+          "were taken",
+          "than in May.",
+          "More trips"
+        ],
+        "answer": "More trips were taken in June than in May.",
+        "explanation": "More … than сравнивает количество, were taken описывает поездки в прошлом."
+      },
+      {
+        "prompt": "В понедельник в библиотеке выдали 20 книг, во вторник — 30. Напишите один факт и одно возможное объяснение. Скажите, чего мы ещё не знаем.",
+        "model": "More books were borrowed on Tuesday than on Monday. The same visitors might have borrowed extra books. We don’t know how many people visited.",
+        "checklist": [
+          "Вы сравнили книги по дням?",
+          "Объяснение отмечено как возможность и не выдаётся за установленный факт?"
+        ]
+      },
+      {
+        "prompt": "Your classmate says the bike project attracted lots of new riders. За 45 секунд объясните, что известно, чего пока не хватает и какой вопрос вы задали бы велосипедистам.",
+        "model": "We know that the bikes made sixty trips in May and ninety in June. That is an increase, but one rider can make several trips. I would ask each rider whether they used these bikes last month too. That would help us understand who is using them.",
+        "checklist": [
+          "Вы различили количество поездок и людей?",
+          "Ваш вопрос действительно помогает проверить гипотезу?"
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "starter-survey-pilot",
+  "type": "conversation",
+  "section": "listening",
+  "cefr": "B2",
+  "topic": "A survey that needs a trial",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": [
+      "Could you share our travel survey with the whole class tonight? We need fifty responses by Tuesday.",
+      "I could, but look at the first question. If I walk to the station and take the train, which box do I tick? It only lets me choose one.",
+      "Oh, we wanted the longest part of the trip. I thought that was obvious.",
+      "It wasn’t to me. Why don’t we ask three classmates to try it before we send the link around?",
+      "Good idea. I’ll add a note about distance and ask those three to tell us where else they get stuck."
+    ],
+    "items": [
+      {
+        "prompt": "Why does the second speaker describe a trip to the station?",
+        "options": [
+          "To show that an instruction can be interpreted in different ways",
+          "To recommend a quicker route",
+          "To explain why fifty responses are impossible",
+          "To suggest dropping all questions about walking"
+        ],
+        "answer": "To show that an instruction can be interpreted in different ways",
+        "explanation": "Пример поездки с двумя видами передвижения показывает неясность правила выбора."
+      },
+      {
+        "prompt": "How does the first speaker’s attitude change?",
+        "options": [
+          "From annoyance to refusal",
+          "From curiosity to disappointment",
+          "From doubt to impatience",
+          "From confidence in the wording to willingness to test it"
+        ],
+        "answer": "From confidence in the wording to willingness to test it",
+        "explanation": "Сначала автор считал правило очевидным. Затем решил уточнить его и проверить анкету на трёх людях."
+      }
+    ]
+  }
+}

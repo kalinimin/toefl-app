@@ -1,0 +1,74 @@
+{
+  "id": "foundation-07-open-afternoon",
+  "type": "foundation_lesson",
+  "section": "foundations",
+  "cefr": "B1",
+  "topic": "Неделя 4 · Планы при условии",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Найдите два возможных исхода и условие для каждого. Предложите свой план с if.",
+    "passage": "Our class is going to meet in the garden on Sunday. If it rains, we will move to the hall. The teacher will send a message at nine on Sunday morning. Please check your phone before you leave home. Bring a notebook to either place because we will collect ideas for our next project.",
+    "items": [
+      {
+        "prompt": "Which instruction applies in both places?",
+        "options": [
+          "Meet in the hall.",
+          "Leave home at nine.",
+          "Bring a notebook."
+        ],
+        "answer": "Bring a notebook.",
+        "explanation": "Either place означает любое из двух мест. Время девять относится к сообщению."
+      },
+      {
+        "prompt": "A picnic moves to a later date. The organizers ___ the picnic.",
+        "options": [
+          "turn down",
+          "put off",
+          "set up"
+        ],
+        "answer": "put off",
+        "explanation": "Put off — отложить на более позднее время. Перенос места сам по себе ещё не означает put off."
+      },
+      {
+        "prompt": "If it ___ on Sunday, we will meet indoors.",
+        "options": [
+          "rains",
+          "will rain",
+          "raining"
+        ],
+        "answer": "rains",
+        "explanation": "В if-части реального будущего условия используют Present Simple. Will можно поставить в главной части."
+      },
+      {
+        "prompt": "Пообещайте позвонить, если встреча отменится.",
+        "pieces": [
+          "the meeting",
+          "I will call",
+          "is cancelled.",
+          "if"
+        ],
+        "answer": "I will call if the meeting is cancelled.",
+        "explanation": "I will call — действие, а if the meeting is cancelled — условие."
+      },
+      {
+        "prompt": "Напишите приятелю два предложения о завтрашней прогулке: основной план и запасной на случай дождя.",
+        "model": "We are going to walk by the river tomorrow. If it rains, we will visit the library instead.",
+        "checklist": [
+          "Названы два разных действия?",
+          "В части с if употреблено настоящее время?"
+        ]
+      },
+      {
+        "prompt": "Invite a friend to an activity. Предложите время, место и запасной план. Затем ответьте на вопрос “What should I bring?” Ориентир — 35 секунд.",
+        "model": "Would you like to visit the market on Saturday morning? We can meet by the bridge at ten. If the market is closed, we will go to the café nearby. Bring a bag in case you buy something.",
+        "checklist": [
+          "Слушателю понятно, где встретиться и что изменится при условии?",
+          "Предложите другой запасной план без подсказки."
+        ],
+        "responseMode": "spoken"
+      }
+    ]
+  }
+}

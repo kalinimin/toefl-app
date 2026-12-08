@@ -1,0 +1,60 @@
+{
+  "id": "starter-lost-receipts",
+  "type": "academic_talk",
+  "section": "listening",
+  "cefr": "C1",
+  "topic": "What a receipt leaves out",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": "Suppose a historian finds a box of receipts from a village shop. Most list cloth and tools, but hardly any mention bread. Would it be fair to say that the villagers rarely ate bread? Before answering, consider how an item got into the box. The shopkeeper wrote a receipt when someone bought goods on credit. Small cash purchases generally left no written record. Moreover, a family that baked at home could eat bread every day without buying a single loaf from the shop. So the surviving papers describe a particular kind of transaction. Counting more receipts from the very same box would make our count of those transactions more precise, but it wouldn’t solve the underlying problem. To investigate diet, we might compare the receipts with household diaries. A diary that describes meals can record bread even on days when no money changed hands. The sources are valuable together because the gaps in one need not be the gaps in the other.",
+    "items": [
+      {
+        "prompt": "What problem does the speaker use the receipts to illustrate?",
+        "options": [
+          "Historical documents are always inaccurate.",
+          "Old prices cannot be compared.",
+          "The process that creates a record limits what it can show.",
+          "A large sample is impossible to count."
+        ],
+        "answer": "The process that creates a record limits what it can show.",
+        "explanation": "Квитанции появлялись лишь при определённых покупках. Ограничение возникает уже при создании источника."
+      },
+      {
+        "prompt": "Which purchase was especially likely to leave a receipt?",
+        "options": [
+          "A small cash purchase of bread",
+          "A tool bought from the shop on credit",
+          "Grain exchanged between neighbors",
+          "A loaf baked at home"
+        ],
+        "answer": "A tool bought from the shop on credit",
+        "explanation": "Продавец выписывал квитанции при продаже в кредит. Предмет сам по себе не определял, будет ли запись."
+      },
+      {
+        "prompt": "Why would counting more receipts from the same box be insufficient?",
+        "options": [
+          "Most of their dates would be unknown.",
+          "The historian already knows the villagers’ diet.",
+          "Diaries are always more accurate.",
+          "Unrecorded activities would still be missing."
+        ],
+        "answer": "Unrecorded activities would still be missing.",
+        "explanation": "Большая выборка точнее описывает записанные сделки, но не добавляет домашнюю выпечку и незаписанные покупки."
+      },
+      {
+        "prompt": "Why does the speaker suggest using household diaries?",
+        "options": [
+          "They may describe consumption apart from purchases.",
+          "They list every transaction on credit.",
+          "They reveal how much each tool cost.",
+          "They can replace all the surviving receipts."
+        ],
+        "answer": "They may describe consumption apart from purchases.",
+        "explanation": "Дневник может упомянуть хлеб за обедом даже тогда, когда его не покупали."
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "starter-seed-shadows",
+  "type": "complete_the_words",
+  "section": "reading",
+  "cefr": "B1",
+  "topic": "Where seeds land",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Введите только пропущенные буквы. Каждая черта соответствует одной букве. Используйте смысл всего абзаца и форму соседних слов.",
+    "passage": "A seed can travel surprisingly far from the tree that produced it. Some resea______ place sha____ baskets ben____ different tr___ before colle_____ fallen se___ every mor____ during aut___. These sim___ traps rev___ patterns that a quick walk through the forest might miss. For example, one basket may fill up even though the nearest tree of that species stands across a stream. In that case, an animal may have carried the seeds there.",
+    "items": [
+      {
+        "prompt": "1. resea______",
+        "answer": "rchers",
+        "explanation": "researchers. Исследование проводят люди. После some здесь нужно существительное во множественном числе."
+      },
+      {
+        "prompt": "2. sha____",
+        "answer": "llow",
+        "explanation": "shallow. Shallow описывает глубину корзин. После ll в этом слове пишется ow."
+      },
+      {
+        "prompt": "3. ben____",
+        "answer": "eath",
+        "explanation": "beneath. Ловушки ставят под деревьями. Beneath связывает baskets и trees."
+      },
+      {
+        "prompt": "4. tr___",
+        "answer": "ees",
+        "explanation": "trees. После different обозначена группа деревьев, поэтому нужно окончание множественного числа."
+      },
+      {
+        "prompt": "5. colle_____",
+        "answer": "cting",
+        "explanation": "collecting. После предлога before действие выражено формой на -ing."
+      },
+      {
+        "prompt": "6. se___",
+        "answer": "eds",
+        "explanation": "seeds. В корзины падают семена. Слово стоит во множественном числе."
+      },
+      {
+        "prompt": "7. mor____",
+        "answer": "ning",
+        "explanation": "morning. Every morning указывает, как часто осматривают ловушки."
+      },
+      {
+        "prompt": "8. aut___",
+        "answer": "umn",
+        "explanation": "autumn. During вводит время года. В слове autumn конечная n не произносится."
+      },
+      {
+        "prompt": "9. sim___",
+        "answer": "ple",
+        "explanation": "simple. Simple описывает устройство ловушек перед существительным traps."
+      },
+      {
+        "prompt": "10. rev___",
+        "answer": "eal",
+        "explanation": "reveal. Подлежащее traps во множественном числе, поэтому reveal употребляется без -s."
+      }
+    ]
+  }
+}

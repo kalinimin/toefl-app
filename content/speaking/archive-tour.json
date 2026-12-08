@@ -1,0 +1,71 @@
+{
+  "id": "starter-archive-tour",
+  "type": "listen_repeat",
+  "section": "speaking",
+  "cefr": "B2",
+  "topic": "Inside the sound archive",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Вы проводите нового участника по зданию. Прослушайте каждую фразу один раз и сразу повторите её вслух как можно точнее. Ориентир на ответ — 8–12 секунд. Затем откройте текст, отметьте одно расхождение и повторите фразу ещё раз.",
+    "items": [
+      {
+        "audio": "This is our sound archive.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "This is our sound archive.",
+        "checklist": [
+          "Сохраните our. Произнесите sound archive как одну смысловую группу."
+        ]
+      },
+      {
+        "audio": "Please close the door behind you.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Please close the door behind you.",
+        "checklist": [
+          "Проверьте последнее сочетание behind you."
+        ]
+      },
+      {
+        "audio": "Each drawer holds a different collection.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Each drawer holds a different collection.",
+        "checklist": [
+          "Сохраните окончание -s в holds и артикль a."
+        ]
+      },
+      {
+        "audio": "These recordings came from a small local station.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "These recordings came from a small local station.",
+        "checklist": [
+          "Проверьте these перед recordings и порядок small local."
+        ]
+      },
+      {
+        "audio": "Put the headphones on before you press the green button.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "Put the headphones on before you press the green button.",
+        "checklist": [
+          "Разделите действия по слову before и сохраните green перед button."
+        ]
+      },
+      {
+        "audio": "If you hear a long silence, let the recording continue to play.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "If you hear a long silence, let the recording continue to play.",
+        "checklist": [
+          "Проверьте артикль в a long silence и окончание continue to play."
+        ]
+      },
+      {
+        "audio": "After you have listened to the final track, write the number of the collection on the request form.",
+        "prompt": "Repeat the sentence aloud.",
+        "model": "After you have listened to the final track, write the number of the collection on the request form.",
+        "checklist": [
+          "Пауза после final track отделяет условие по времени от инструкции. Сохраните of the collection и on the request form."
+        ]
+      }
+    ]
+  }
+}

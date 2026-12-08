@@ -1,6 +1,7 @@
 import { SQLiteProvider, useSQLiteContext } from 'expo-sqlite';
 import { useMemo, type ReactNode } from 'react';
 import * as db from './db';
+import { withStarterTasks } from './starter-tasks';
 import type { Section, TaskFile } from './types';
 
 export interface Storage {
@@ -20,7 +21,7 @@ export function StorageProvider({ children }: { children: ReactNode }) {
 
 export function useStorage(): Storage {
   const database = useSQLiteContext();
-  return useMemo(() => ({
+  return useMemo(() => withStarterTasks({
     getKv: (key) => db.getKv(database, key),
     setKv: (key, value) => db.setKv(database, key, value),
     countBySection: () => db.countBySection(database),

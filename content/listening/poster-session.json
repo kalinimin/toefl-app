@@ -1,0 +1,43 @@
+{
+  "id": "starter-poster-session",
+  "type": "conversation",
+  "section": "listening",
+  "cefr": "B1",
+  "topic": "A poster for Friday",
+  "source": "original",
+  "version": 1,
+  "content": {
+    "format": "practice-v1",
+    "instructions": "Сначала прослушайте запись целиком. Затем ответьте на вопросы. При повторном прослушивании найдите слова, которые подтверждают ваш выбор.",
+    "audio": [
+      "My poster session is on Friday. I brought the file, but the big printer is out of paper. Should I try the library?",
+      "Their printer only takes small sheets. We’ll get a new roll here tomorrow morning. If you leave the file with me now, I can put it first in line.",
+      "That would work. Do I have to come back when the roll arrives?",
+      "No. I’ll send a message when it’s ready. Just check the spelling of your name before you leave the file."
+    ],
+    "items": [
+      {
+        "prompt": "Why does the student consider going to the library?",
+        "options": [
+          "It offers free design advice.",
+          "The session has moved there.",
+          "The large printer currently has no paper.",
+          "The library already has the file."
+        ],
+        "answer": "The large printer currently has no paper.",
+        "explanation": "Студент говорит, что файл принёс, а в большом принтере закончилась бумага."
+      },
+      {
+        "prompt": "What should the student do before leaving?",
+        "options": [
+          "Order a roll of paper",
+          "Check the name on the poster",
+          "Print several small copies",
+          "Send a reminder to the library"
+        ],
+        "answer": "Check the name on the poster",
+        "explanation": "Последняя реплика содержит действие на сейчас. Возвращаться при доставке бумаги не требуется."
+      }
+    ]
+  }
+}
